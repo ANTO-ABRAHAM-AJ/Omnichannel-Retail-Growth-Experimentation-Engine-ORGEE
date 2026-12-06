@@ -57,7 +57,7 @@ What makes it different is the honesty: **three of the five growth ideas did not
 
 | # | The idea | What the data showed | Where |
 |:-:|---|---|---|
-| 01 | A personalized recommendation engine beats recommending best-sellers | Offline Hit Rate@5 was **0.07%** against **1.07%** for a simple popularity list, about 15× worse | [Phase 7](07_Recommendation_Intelligence/README.md) |
+| 01 | A personalized recommendation engine beats recommending best-sellers | Offline Hit Rate@5 on real Olist purchases was **0.07%** against **1.07%** for a simple popularity list, about 15× worse | [Phase 7](07_Recommendation_Intelligence/README.md) |
 | 02 | Personalization lifts purchase conversion | Treatment **2.06%** vs control **2.16%**, p = 0.8126. Formal decision: **do not ship** | [Phase 8](08_Experimentation/README.md) |
 | 03 | Some marketing channels clearly outperform others | All 5 channels convert at **0.78% to 0.83%**, within 0.05 points of each other, which is normal random variation | [Phase 4](04_Advanced_SQL_Analytics/09_Marketing_Performance_Results.md) |
 | 04 | A small group of customers drives most of the value | The top 10% bring **41.14%** of revenue. Champions are worth **10.07×** an at-risk customer | [Phase 6](06_Customer_Product_Analytics/README.md) |
@@ -131,7 +131,7 @@ The what-if page holds a lesson of its own. Raising conversion and order value b
 | 🛒 | **Fix the product-view-to-cart step first** | It loses 62.76% of engaged sessions, the largest leak in the funnel | High |
 | 🔁 | **Rebuild the first month after purchase** | Only 0.48% return in month one. Second-order incentives belong here, not spread over a year | High |
 | 💎 | **Spend retention money by segment** | Champions are worth 10.07× at-risk customers, and the top 10% bring 41.14% of revenue | High |
-| 🚫 | **Don't deploy the current recommendation engine** | It lost offline (0.07% vs 1.07%) and in the A/B test (p = 0.81). Treat it as research | High |
+| 🚫 | **Don't deploy the current recommendation engine** | It lost offline on real Olist purchases (0.07% vs 1.07%) and in the A/B test (p = 0.81). Treat it as research | High |
 | 📣 | **Test before moving marketing budget** | No channel is meaningfully better, so shifting spend now would be guesswork | Medium |
 
 ---
@@ -181,7 +181,7 @@ flowchart TB
 | [04 Advanced SQL analytics](04_Advanced_SQL_Analytics/README.md) | Where does revenue come from? | Top 10% of customers bring 41.14% of revenue |
 | [05 Customer journey](05_Customer_Journey_Analytics/README.md) | Where do shoppers drop off, and do they come back? | 62.76% leak before the cart; 0.48% return in month one |
 | [06 Customer & product analytics](06_Customer_Product_Analytics/README.md) | Which customers are worth keeping? | Champions are worth 10.07× at-risk customers |
-| [07 Recommendation intelligence](07_Recommendation_Intelligence/README.md) | Does personalization beat best-sellers offline? | No: 0.07% vs 1.07% Hit Rate@5 |
+| [07 Recommendation intelligence](07_Recommendation_Intelligence/README.md) | Does personalization beat best-sellers offline? | No: 0.07% vs 1.07% Hit Rate@5 on real Olist purchases |
 | [08 Experimentation](08_Experimentation/README.md) | Does it lift conversion in a controlled test? | No: p = 0.8126, do not ship |
 | [09 Power BI platform](09_PowerBI_Executive_Platform/README.md) | Can each team see its numbers in one place? | 5 cross-filtered dashboards |
 | [10 Decision scenarios](10_Decision_Scenarios/README.md) | What happens if management pulls a lever? | Conversion and order value move revenue; small retention gains barely do |
