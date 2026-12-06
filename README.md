@@ -95,7 +95,7 @@ Test `exp_001` compared a **best-sellers** list (control) with **personalized re
 2. **Significance test.** A two-proportion z-test, written directly in T-SQL, gave p = 0.8126. The answer was later reproduced exactly in Python with `scipy.stats` ([validation](08_Experimentation/python%20validation/python_validation_results.md)).
 3. **Decision.** The result was **do not ship**. There was no significant lift, the point estimate was negative, and the engine had already lost to best-sellers offline.
 
-One honest caveat: with about 2,200 eligible users per group, the test could only reliably detect a lift of **1.23 points or more**. It shows *no evidence that personalization helps*, which is not the same as proving it has no effect. Detecting a realistic 10% lift would need about 71,000 users per group.
+One honest caveat: of the ~49,700 users assigned to each group, only about 2,200 reached the recommendation slot (2,223 control, 2,188 treatment), and conversion was measured on them. With that few, the test could only reliably detect a lift of **1.23 points or more**. It shows *no evidence that personalization helps*, which is not the same as proving it has no effect. Detecting a realistic 10% lift would need about 75,000 users per group (standard two-proportion formula, 80% power, α = 0.05).
 
 ---
 
@@ -259,7 +259,7 @@ Revenue, customer and retention figures count only orders with `order_status = '
 <br>
 
 - Re-test recommendations with collaborative filtering or a hybrid model, against the same popularity baseline.
-- Size the next experiment for a realistic lift (around 71,000 users per group for a 10% relative lift).
+- Size the next experiment for a realistic lift (around 75,000 users per group for a 10% relative lift).
 - Add interaction effects to the what-if model, and a time-series forecast alongside it.
 - Replace the hard-coded customer count in the Power BI coverage measure with a live count.
 
