@@ -1,0 +1,426 @@
+{
+  "source": "ORGEE Phase 11, real Olist orders (processed). Test period: 2018 orders.",
+  "population_orders": 95824,
+  "late_orders": 6381,
+  "cliff": [
+    {
+      "days_vs_promise": -7,
+      "orders": 4815,
+      "score": 4.26,
+      "bad_pct": 9.3
+    },
+    {
+      "days_vs_promise": -6,
+      "orders": 3603,
+      "score": 4.25,
+      "bad_pct": 9.38
+    },
+    {
+      "days_vs_promise": -5,
+      "orders": 2208,
+      "score": 4.2,
+      "bad_pct": 10.73
+    },
+    {
+      "days_vs_promise": -4,
+      "orders": 1903,
+      "score": 4.15,
+      "bad_pct": 10.98
+    },
+    {
+      "days_vs_promise": -3,
+      "orders": 1715,
+      "score": 4.12,
+      "bad_pct": 10.96
+    },
+    {
+      "days_vs_promise": -2,
+      "orders": 1540,
+      "score": 4.12,
+      "bad_pct": 11.62
+    },
+    {
+      "days_vs_promise": -1,
+      "orders": 1450,
+      "score": 4.16,
+      "bad_pct": 11.03
+    },
+    {
+      "days_vs_promise": 0,
+      "orders": 1280,
+      "score": 4.04,
+      "bad_pct": 12.27
+    },
+    {
+      "days_vs_promise": 1,
+      "orders": 820,
+      "score": 3.73,
+      "bad_pct": 19.76
+    },
+    {
+      "days_vs_promise": 2,
+      "orders": 536,
+      "score": 3.18,
+      "bad_pct": 34.33
+    },
+    {
+      "days_vs_promise": 3,
+      "orders": 496,
+      "score": 2.68,
+      "bad_pct": 50.4
+    },
+    {
+      "days_vs_promise": 4,
+      "orders": 436,
+      "score": 2.5,
+      "bad_pct": 55.96
+    },
+    {
+      "days_vs_promise": 5,
+      "orders": 434,
+      "score": 2.19,
+      "bad_pct": 64.52
+    },
+    {
+      "days_vs_promise": 6,
+      "orders": 407,
+      "score": 1.81,
+      "bad_pct": 76.66
+    },
+    {
+      "days_vs_promise": 7,
+      "orders": 471,
+      "score": 1.92,
+      "bad_pct": 73.25
+    }
+  ],
+  "same_wait_bands": [
+    {
+      "band": "10-14",
+      "late": false,
+      "orders": 24211,
+      "score": 4.28,
+      "bad_pct": 9.16
+    },
+    {
+      "band": "10-14",
+      "late": true,
+      "orders": 250,
+      "score": 3.21,
+      "bad_pct": 35.2
+    },
+    {
+      "band": "15-19",
+      "late": false,
+      "orders": 12421,
+      "score": 4.17,
+      "bad_pct": 10.91
+    },
+    {
+      "band": "15-19",
+      "late": true,
+      "orders": 347,
+      "score": 2.9,
+      "bad_pct": 43.8
+    },
+    {
+      "band": "20-24",
+      "late": false,
+      "orders": 5889,
+      "score": 4.05,
+      "bad_pct": 12.77
+    },
+    {
+      "band": "20-24",
+      "late": true,
+      "orders": 846,
+      "score": 2.91,
+      "bad_pct": 43.03
+    },
+    {
+      "band": "25-29",
+      "late": false,
+      "orders": 2178,
+      "score": 3.88,
+      "bad_pct": 15.34
+    },
+    {
+      "band": "25-29",
+      "late": true,
+      "orders": 1211,
+      "score": 2.43,
+      "bad_pct": 57.97
+    },
+    {
+      "band": "30-34",
+      "late": false,
+      "orders": 725,
+      "score": 3.79,
+      "bad_pct": 18.48
+    },
+    {
+      "band": "30-34",
+      "late": true,
+      "orders": 1061,
+      "score": 2.05,
+      "bad_pct": 68.61
+    }
+  ],
+  "test_orders_2018": 52462,
+  "baseline": {
+    "avg_promise_days": 23.43,
+    "pct_broken": 7.61
+  },
+  "flat_padding": [
+    {
+      "extra_days": -5,
+      "avg_promise_days": 18.43,
+      "pct_broken": 17.7
+    },
+    {
+      "extra_days": -4,
+      "avg_promise_days": 19.43,
+      "pct_broken": 15.31
+    },
+    {
+      "extra_days": -3,
+      "avg_promise_days": 20.43,
+      "pct_broken": 13.15
+    },
+    {
+      "extra_days": -2,
+      "avg_promise_days": 21.43,
+      "pct_broken": 11.18
+    },
+    {
+      "extra_days": -1,
+      "avg_promise_days": 22.43,
+      "pct_broken": 9.25
+    },
+    {
+      "extra_days": 0,
+      "avg_promise_days": 23.43,
+      "pct_broken": 7.61
+    },
+    {
+      "extra_days": 1,
+      "avg_promise_days": 24.43,
+      "pct_broken": 6.66
+    },
+    {
+      "extra_days": 2,
+      "avg_promise_days": 25.43,
+      "pct_broken": 6.02
+    },
+    {
+      "extra_days": 3,
+      "avg_promise_days": 26.43,
+      "pct_broken": 5.41
+    },
+    {
+      "extra_days": 4,
+      "avg_promise_days": 27.43,
+      "pct_broken": 4.87
+    },
+    {
+      "extra_days": 5,
+      "avg_promise_days": 28.43,
+      "pct_broken": 4.33
+    },
+    {
+      "extra_days": 6,
+      "avg_promise_days": 29.43,
+      "pct_broken": 3.82
+    },
+    {
+      "extra_days": 7,
+      "avg_promise_days": 30.43,
+      "pct_broken": 3.28
+    },
+    {
+      "extra_days": 8,
+      "avg_promise_days": 31.43,
+      "pct_broken": 2.86
+    },
+    {
+      "extra_days": 9,
+      "avg_promise_days": 32.43,
+      "pct_broken": 2.59
+    },
+    {
+      "extra_days": 10,
+      "avg_promise_days": 33.43,
+      "pct_broken": 2.33
+    },
+    {
+      "extra_days": 11,
+      "avg_promise_days": 34.43,
+      "pct_broken": 2.13
+    },
+    {
+      "extra_days": 12,
+      "avg_promise_days": 35.43,
+      "pct_broken": 1.93
+    },
+    {
+      "extra_days": 13,
+      "avg_promise_days": 36.43,
+      "pct_broken": 1.74
+    },
+    {
+      "extra_days": 14,
+      "avg_promise_days": 37.43,
+      "pct_broken": 1.55
+    },
+    {
+      "extra_days": 15,
+      "avg_promise_days": 38.43,
+      "pct_broken": 1.34
+    }
+  ],
+  "storm_rules": [
+    {
+      "threshold_percentile": 0.6,
+      "threshold_backlog_days": 10.69,
+      "extra_days_in_storm": 3,
+      "pct_orders_in_storm": 36.41,
+      "avg_extra_days": 1.09,
+      "avg_promise_days": 24.53,
+      "pct_broken_storm_rule": 6.4,
+      "pct_broken_flat_padding": 6.6,
+      "storm_rule_advantage_pp": 0.2
+    },
+    {
+      "threshold_percentile": 0.6,
+      "threshold_backlog_days": 10.69,
+      "extra_days_in_storm": 5,
+      "pct_orders_in_storm": 36.41,
+      "avg_extra_days": 1.82,
+      "avg_promise_days": 25.25,
+      "pct_broken_storm_rule": 5.75,
+      "pct_broken_flat_padding": 6.14,
+      "storm_rule_advantage_pp": 0.38
+    },
+    {
+      "threshold_percentile": 0.6,
+      "threshold_backlog_days": 10.69,
+      "extra_days_in_storm": 7,
+      "pct_orders_in_storm": 36.41,
+      "avg_extra_days": 2.55,
+      "avg_promise_days": 25.98,
+      "pct_broken_storm_rule": 5.1,
+      "pct_broken_flat_padding": 5.69,
+      "storm_rule_advantage_pp": 0.58
+    },
+    {
+      "threshold_percentile": 0.6,
+      "threshold_backlog_days": 10.69,
+      "extra_days_in_storm": 10,
+      "pct_orders_in_storm": 36.41,
+      "avg_extra_days": 3.64,
+      "avg_promise_days": 27.07,
+      "pct_broken_storm_rule": 4.47,
+      "pct_broken_flat_padding": 5.06,
+      "storm_rule_advantage_pp": 0.6
+    },
+    {
+      "threshold_percentile": 0.7,
+      "threshold_backlog_days": 12.23,
+      "extra_days_in_storm": 3,
+      "pct_orders_in_storm": 28.94,
+      "avg_extra_days": 0.87,
+      "avg_promise_days": 24.3,
+      "pct_broken_storm_rule": 6.57,
+      "pct_broken_flat_padding": 6.79,
+      "storm_rule_advantage_pp": 0.22
+    },
+    {
+      "threshold_percentile": 0.7,
+      "threshold_backlog_days": 12.23,
+      "extra_days_in_storm": 5,
+      "pct_orders_in_storm": 28.94,
+      "avg_extra_days": 1.45,
+      "avg_promise_days": 24.88,
+      "pct_broken_storm_rule": 6.0,
+      "pct_broken_flat_padding": 6.38,
+      "storm_rule_advantage_pp": 0.38
+    },
+    {
+      "threshold_percentile": 0.7,
+      "threshold_backlog_days": 12.23,
+      "extra_days_in_storm": 7,
+      "pct_orders_in_storm": 28.94,
+      "avg_extra_days": 2.03,
+      "avg_promise_days": 25.46,
+      "pct_broken_storm_rule": 5.42,
+      "pct_broken_flat_padding": 6.01,
+      "storm_rule_advantage_pp": 0.58
+    },
+    {
+      "threshold_percentile": 0.7,
+      "threshold_backlog_days": 12.23,
+      "extra_days_in_storm": 10,
+      "pct_orders_in_storm": 28.94,
+      "avg_extra_days": 2.89,
+      "avg_promise_days": 26.33,
+      "pct_broken_storm_rule": 4.85,
+      "pct_broken_flat_padding": 5.47,
+      "storm_rule_advantage_pp": 0.63
+    },
+    {
+      "threshold_percentile": 0.8,
+      "threshold_backlog_days": 13.49,
+      "extra_days_in_storm": 3,
+      "pct_orders_in_storm": 21.88,
+      "avg_extra_days": 0.66,
+      "avg_promise_days": 24.09,
+      "pct_broken_storm_rule": 6.74,
+      "pct_broken_flat_padding": 6.99,
+      "storm_rule_advantage_pp": 0.24
+    },
+    {
+      "threshold_percentile": 0.8,
+      "threshold_backlog_days": 13.49,
+      "extra_days_in_storm": 5,
+      "pct_orders_in_storm": 21.88,
+      "avg_extra_days": 1.09,
+      "avg_promise_days": 24.53,
+      "pct_broken_storm_rule": 6.26,
+      "pct_broken_flat_padding": 6.6,
+      "storm_rule_advantage_pp": 0.34
+    },
+    {
+      "threshold_percentile": 0.8,
+      "threshold_backlog_days": 13.49,
+      "extra_days_in_storm": 7,
+      "pct_orders_in_storm": 21.88,
+      "avg_extra_days": 1.53,
+      "avg_promise_days": 24.96,
+      "pct_broken_storm_rule": 5.78,
+      "pct_broken_flat_padding": 6.32,
+      "storm_rule_advantage_pp": 0.54
+    },
+    {
+      "threshold_percentile": 0.8,
+      "threshold_backlog_days": 13.49,
+      "extra_days_in_storm": 10,
+      "pct_orders_in_storm": 21.88,
+      "avg_extra_days": 2.19,
+      "avg_promise_days": 25.62,
+      "pct_broken_storm_rule": 5.29,
+      "pct_broken_flat_padding": 5.91,
+      "storm_rule_advantage_pp": 0.62
+    }
+  ],
+  "recommended_rule": {
+    "threshold_percentile": 0.8,
+    "threshold_backlog_days": 13.49,
+    "extra_days_in_storm": 10.0,
+    "pct_orders_in_storm": 21.88,
+    "avg_extra_days": 2.19,
+    "avg_promise_days": 25.62,
+    "pct_broken_storm_rule": 5.29,
+    "pct_broken_flat_padding": 5.91,
+    "storm_rule_advantage_pp": 0.62
+  }
+}
