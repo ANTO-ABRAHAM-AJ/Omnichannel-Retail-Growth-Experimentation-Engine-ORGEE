@@ -111,8 +111,8 @@ The analysis then measures how much total seller revenue each quartile controls.
 
 | Revenue Quartile | Seller Count | Quartile Revenue | % of Total Revenue |
 |---:|---:|---:|---:|
-| 1 | 743 | R$1,147,300.53 | 86.78% |
-| 2 | 743 | R$132,130.39 | 9.92% |
+| 1 | 743 | R$11,473,008.53 | 86.78% |
+| 2 | 743 | R$1,312,039.83 | 9.92% |
 | 3 | 742 | R$358,450.49 | 2.71% |
 | 4 | 742 | R$77,999.26 | 0.59% |
 
@@ -171,16 +171,16 @@ This is the complete result set for the seller-state analysis.
 
 | State | Seller Count | Total Revenue | Average Revenue per Seller |
 |---|---:|---:|---:|
-| SP | 1,769 | R$850,951.46 | R$4,810.35 |
-| PR | 335 | R$123,209.96 | R$3,679.00 |
-| MG | 236 | R$97,786.31 | R$4,143.50 |
-| RJ | 163 | R$82,061.59 | R$5,034.43 |
-| SC | 184 | R$61,359.65 | R$3,334.74 |
-| RS | 125 | R$37,341.08 | R$2,987.30 |
-| BA | 18 | R$27,925.51 | R$1,540.31 |
-| DF | 30 | R$9,840.31 | R$3,161.34 |
-| PE | 9 | R$9,116.45 | R$10,129.35 |
-| GO | 39 | R$6,480.69 | R$1,661.71 |
+| SP | 1,769 | R$8,509,511.46 | R$4,810.35 |
+| PR | 335 | R$1,232,096.99 | R$3,677.90 |
+| MG | 236 | R$977,866.31 | R$4,143.50 |
+| RJ | 163 | R$820,611.59 | R$5,034.43 |
+| SC | 184 | R$613,591.65 | R$3,334.74 |
+| RS | 125 | R$373,412.08 | R$2,987.30 |
+| BA | 18 | R$277,925.51 | R$15,440.31 |
+| DF | 30 | R$94,840.31 | R$3,161.34 |
+| PE | 9 | R$91,164.15 | R$10,129.35 |
+| GO | 39 | R$64,806.59 | R$1,661.71 |
 
 > The screenshot contains the complete 22-state result set.
 
@@ -220,7 +220,7 @@ São Paulo (`SP`) has the largest seller base and the highest total seller reven
 
 However, the state-level results also demonstrate that **seller count and average revenue per seller are not necessarily aligned**.
 
-For example, `PE` has only **9 sellers** but an average revenue per seller of approximately **R$10,129**, considerably higher than the larger seller populations in several other states.
+For example, `BA` has only **18 sellers** but an average revenue per seller of approximately **R$15,440**, and `PE` has only **9 sellers** at approximately **R$10,129** per seller. Both are well above `SP` (approximately **R$4,810** per seller). In `BA`, much of this comes from one high-value seller (the #2 seller overall, R$217,940.44).
 
 Small seller populations should therefore be interpreted cautiously when comparing average revenue per seller.
 

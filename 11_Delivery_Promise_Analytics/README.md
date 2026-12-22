@@ -45,6 +45,7 @@ Every order carries a **promised delivery date**. Two customers can wait exactly
 | `sql/05_storm_weeks.sql` | Do broken promises cluster, and is there a warning sign? | `RANK`, `NTILE`, calendar table from `Dim_Date`, correlated subqueries |
 | `sql/06_cost_of_broken_promises.sql` | What did broken promises cost? | Matched effect × volume, `ROW_NUMBER`, `COUNT OVER` |
 | `python/07_promise_engine.py` | Can a storm rule beat Olist's promises? | Train on 2017, test on 2018, comparison with flat padding |
+| `08_Storm_Rule_Launch_Pack.md` | Should we launch it, and how? | Business case, stakeholders, AS-IS / TO-BE, requirements, user stories, A/B rollout plan, KPI tree, risks |
 
 Results documents: `01_` to `07_..._Results.md` in this folder. SSMS result screenshots: `images/`. Promise Engine outputs: `results/`.
 
@@ -78,6 +79,8 @@ No existing table, view or constraint from Phases 3 to 10 is modified.
 2. **Add buffer only when the network is under stress.** Use the in-transit backlog as a daily signal; when it is in the top 20% (above about 13.5 days of normal deliveries), extend new promises.
 3. **Prioritize the Northeast routes** (AL 20.81%, MA 17.13%, SE 14.97% late) for carrier capacity in storm periods.
 4. **Measure the sales side before scaling.** Longer promises may lower conversion. Run the storm rule as an A/B test that tracks both conversion and broken promises.
+
+The full business case, requirements, user stories and rollout test plan are in [`08_Storm_Rule_Launch_Pack.md`](08_Storm_Rule_Launch_Pack.md).
 
 ---
 

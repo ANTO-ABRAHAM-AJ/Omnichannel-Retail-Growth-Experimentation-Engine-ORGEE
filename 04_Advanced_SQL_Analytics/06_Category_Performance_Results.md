@@ -84,25 +84,25 @@ The SQL query uses `TOP 15`, therefore the result contains exactly **15 rows**.
 
 | Revenue Rank | Category | Items Sold | Total Revenue | Average Item Price |
 |---:|---|---:|---:|---:|
-| 1 | health_beauty | 9,465 | R$123,313.72 | R$130.28 |
-| 2 | watches_gifts | 5,859 | R$116,617.98 | R$199.04 |
-| 3 | bed_bath_table | 10,953 | R$102,343.76 | R$93.44 |
-| 4 | sports_leisure | 8,431 | R$95,482.55 | R$113.25 |
-| 5 | computers_accessories | 7,644 | R$88,872.61 | R$116.26 |
-| 6 | furniture_decor | 8,160 | R$71,927.69 | R$87.25 |
-| 7 | housewares | 6,795 | R$61,562.68 | R$90.60 |
-| 8 | cool_stuff | 3,718 | R$61,020.10 | R$164.12 |
-| 9 | auto | 4,140 | R$57,896.65 | R$139.85 |
-| 10 | toys | 4,030 | R$47,128.46 | R$116.94 |
-| 11 | garden_tools | 4,268 | R$47,049.28 | R$110.24 |
-| 12 | baby | 2,982 | R$40,042.18 | R$134.28 |
-| 13 | perfumery | 3,340 | R$39,014.45 | R$116.81 |
-| 14 | telephony | 4,430 | R$30,986.02 | R$69.95 |
-| 15 | office_furniture | 1,668 | R$26,815.31 | R$160.76 |
+| 1 | health_beauty | 9,465 | R$1,233,131.72 | R$130.28 |
+| 2 | watches_gifts | 5,859 | R$1,166,176.98 | R$199.04 |
+| 3 | bed_bath_table | 10,953 | R$1,023,434.76 | R$93.44 |
+| 4 | sports_leisure | 8,431 | R$954,852.55 | R$113.25 |
+| 5 | computers_accessories | 7,644 | R$888,724.61 | R$116.26 |
+| 6 | furniture_decor | 8,160 | R$711,927.69 | R$87.25 |
+| 7 | housewares | 6,795 | R$615,628.69 | R$90.60 |
+| 8 | cool_stuff | 3,718 | R$610,204.10 | R$164.12 |
+| 9 | auto | 4,140 | R$578,966.65 | R$139.85 |
+| 10 | toys | 4,030 | R$471,286.48 | R$116.94 |
+| 11 | garden_tools | 4,268 | R$470,495.28 | R$110.24 |
+| 12 | baby | 2,982 | R$400,421.84 | R$134.28 |
+| 13 | perfumery | 3,340 | R$390,144.65 | R$116.81 |
+| 14 | telephony | 4,430 | R$309,860.23 | R$69.95 |
+| 15 | office_furniture | 1,668 | R$268,154.31 | R$160.76 |
 
 ### Key Observation
 
-`health_beauty` is the highest-revenue category in the captured result, generating approximately **R$123.31K** in delivered revenue.
+`health_beauty` is the highest-revenue category in the captured result, generating approximately **R$1.23M** in delivered revenue.
 
 `watches_gifts` ranks second despite having substantially fewer items sold, reflecting its higher average item price.
 
@@ -146,26 +146,26 @@ The SQL script remains the authoritative source for the complete 71-category ran
 
 | Category Rank | Category | Total Revenue | % of Total | Cumulative % |
 |---:|---|---:|---:|---:|
-| 1 | health_beauty | R$123,313.72 | 9.45% | 9.45% |
-| 2 | watches_gifts | R$116,617.98 | 8.94% | 18.39% |
-| 3 | bed_bath_table | R$102,343.76 | 7.85% | 26.24% |
-| 4 | sports_leisure | R$95,482.55 | 7.32% | 33.56% |
-| 5 | computers_accessories | R$88,872.61 | 6.81% | 40.37% |
-| 6 | furniture_decor | R$71,927.69 | 5.46% | 45.83% |
-| 7 | housewares | R$61,562.68 | 4.72% | 50.55% |
-| 8 | cool_stuff | R$61,020.10 | 4.68% | 55.22% |
-| 9 | auto | R$57,896.65 | 4.44% | 59.66% |
-| 10 | toys | R$47,128.46 | 3.61% | 63.27% |
-| 11 | garden_tools | R$47,049.28 | 3.61% | 66.88% |
-| 12 | baby | R$40,042.18 | 3.07% | 69.95% |
-| 13 | perfumery | R$39,014.45 | 2.99% | 72.94% |
-| 14 | telephony | R$30,986.02 | 2.38% | 75.32% |
-| 15 | office_furniture | R$26,815.31 | 2.06% | 77.39% |
-| 16 | stationery | R$22,378.69 | 1.72% | 79.09% |
-| 17 | computers | R$21,868.14 | 1.68% | 80.76% |
-| 18 | pet_shop | R$21,165.94 | 1.62% | 82.39% |
-| 19 | musical_instruments | R$18,435.74 | 1.41% | 83.80% |
-| 20 | small_appliances | R$18,275.42 | 1.40% | 85.20% |
+| 1 | health_beauty | R$1,233,131.72 | 9.45% | 9.45% |
+| 2 | watches_gifts | R$1,166,176.98 | 8.94% | 18.39% |
+| 3 | bed_bath_table | R$1,023,434.76 | 7.85% | 26.24% |
+| 4 | sports_leisure | R$954,852.55 | 7.32% | 33.56% |
+| 5 | computers_accessories | R$888,724.61 | 6.81% | 40.37% |
+| 6 | furniture_decor | R$711,927.69 | 5.46% | 45.83% |
+| 7 | housewares | R$615,628.69 | 4.72% | 50.55% |
+| 8 | cool_stuff | R$610,204.10 | 4.68% | 55.22% |
+| 9 | auto | R$578,966.65 | 4.44% | 59.66% |
+| 10 | toys | R$471,286.48 | 3.61% | 63.27% |
+| 11 | garden_tools | R$470,495.28 | 3.61% | 66.88% |
+| 12 | baby | R$400,421.84 | 3.07% | 69.95% |
+| 13 | perfumery | R$390,144.65 | 2.99% | 72.94% |
+| 14 | telephony | R$309,860.23 | 2.38% | 75.32% |
+| 15 | office_furniture | R$268,154.31 | 2.06% | 77.39% |
+| 16 | stationery | R$223,788.69 | 1.72% | 79.09% |
+| 17 | computers | R$218,684.14 | 1.68% | 80.76% |
+| 18 | pet_shop | R$211,695.64 | 1.62% | 82.39% |
+| 19 | musical_instruments | R$184,315.74 | 1.41% | 83.80% |
+| 20 | small_appliances | R$182,754.12 | 1.40% | 85.20% |
 
 ### Important Note on the Pareto Observation
 
@@ -210,13 +210,13 @@ This is the complete result set for the high-AOV analysis.
 
 | AOV Rank | Category | Items Sold | Total Revenue | Average Item Price | Revenue Rank |
 |---:|---|---:|---:|---:|---:|
-| 1 | computers | 199 | R$21,868.14 | R$1,098.92 | 17 |
-| 2 | small_appliances_home_oven_and_coffee | 73 | R$4,659.56 | R$638.21 | 35 |
+| 1 | computers | 199 | R$218,684.14 | R$1,098.92 | 17 |
+| 2 | small_appliances_home_oven_and_coffee | 73 | R$46,589.56 | R$638.21 | 35 |
 | 3 | home_appliances_2 | 231 | R$107,953.95 | R$467.33 | 26 |
 | 4 | agro_industry_and_commerce | 206 | R$70,566.10 | R$342.55 | 29 |
-| 5 | musical_instruments | 651 | R$18,435.74 | R$283.13 | 19 |
-| 6 | small_appliances | 658 | R$18,275.42 | R$277.74 | 20 |
-| 7 | fixed_telephony | 255 | R$5,531.21 | R$216.92 | 32 |
+| 5 | musical_instruments | 651 | R$184,315.74 | R$283.13 | 19 |
+| 6 | small_appliances | 658 | R$182,754.12 | R$277.74 | 20 |
+| 7 | fixed_telephony | 255 | R$55,315.21 | R$216.92 | 32 |
 | 8 | construction_tools_safety | 183 | R$38,773.22 | R$211.88 | 39 |
 | 10 | furniture_bedroom | 103 | R$19,051.80 | R$184.97 | 48 |
 
