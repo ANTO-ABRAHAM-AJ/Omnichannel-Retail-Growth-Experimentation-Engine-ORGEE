@@ -46,6 +46,7 @@ Every order carries a **promised delivery date**. Two customers can wait exactly
 | `sql/06_cost_of_broken_promises.sql` | What did broken promises cost? | Matched effect × volume, `ROW_NUMBER`, `COUNT OVER` |
 | `python/07_promise_engine.py` | Can a storm rule beat Olist's promises? | Train on 2017, test on 2018, comparison with flat padding |
 | `08_Storm_Rule_Launch_Pack.md` | Should we launch it, and how? | Business case, stakeholders, AS-IS / TO-BE, requirements, user stories, A/B rollout plan, KPI tree, risks |
+| `09_Storm_Rule_Decision_Model.xlsx` | Which rule, and is it worth it? | Excel model for managers: pick a threshold and extra days, INDEX/MATCH into the 12 backtest results, sensitivity grids, scatter chart, business case with a conversion-loss assumption |
 
 Results documents: `01_` to `07_..._Results.md` in this folder. SSMS result screenshots: `images/`. Promise Engine outputs: `results/`.
 
