@@ -63,7 +63,7 @@ Total Historical CLV = SUM(Customer_RFM_Segments[historical_clv])
 ```dax
 Total Revenue = CALCULATE(SUM(Fact_Order_Items[price]), Fact_Order_Items[order_status] = "delivered")
 ```
-The baseline figure ($13.22M) that every other revenue calculation in Phases 9 and 10 traces back to.
+The baseline figure (R$13.22M) that every other revenue calculation in Phases 9 and 10 traces back to.
 
 ### Delivered Orders
 ```dax

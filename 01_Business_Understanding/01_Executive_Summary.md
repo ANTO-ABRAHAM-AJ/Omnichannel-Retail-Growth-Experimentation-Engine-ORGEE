@@ -49,7 +49,7 @@ Ten phases, each producing one dedicated deliverable, each building on the verif
 
 ## 4. What the Data Actually Showed
 
-- **$13.22M** in delivered revenue across **96,478 orders** and **93,358 active customers**, at a **$137.04** average order value.
+- **R$13.22M** in delivered revenue across **96,478 orders** and **93,358 active customers**, at a **R$137.04** average order value.
 - Revenue is heavily concentrated: the **top 10% of customers generate 41.14%** of total revenue, and the top 20% generate 56.78% — a real dependency risk, not a hypothetical one.
 - **Retention is the single biggest opportunity in the business.** Only **3.00%** of customers ever place a second order, and blended retention falls from 100% at the point of purchase to just **0.48% within one month**.
 - The largest single point of friction in the customer journey is **Product View → Add to Cart, a 62.76% drop-off** — larger than any other stage in the funnel, including the final purchase step itself.

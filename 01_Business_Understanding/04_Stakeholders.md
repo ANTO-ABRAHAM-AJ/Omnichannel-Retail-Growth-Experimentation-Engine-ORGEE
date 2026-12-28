@@ -18,7 +18,7 @@ Each stakeholder group below maps to a dedicated Power BI page (Phase 9), built 
 ## Customer / CRM Leads
 
 **What they need:** Which customer segments are most valuable, what the real retention curve looks like, and where a retention intervention would have the most leverage.
-**How they use it:** The **Customer** page's RFM segmentation and cohort retention curve identify Potential Loyalists (21,655 customers, $207.83 average CLV) as the segment combining the most scalable value, and the retention curve makes the urgency of the Month 0→Month 1 drop-off (100% → 0.48%) immediately visible rather than buried in a table.
+**How they use it:** The **Customer** page's RFM segmentation and cohort retention curve identify Potential Loyalists (21,655 customers, R$207.83 average CLV) as the segment combining the most scalable value, and the retention curve makes the urgency of the Month 0→Month 1 drop-off (100% → 0.48%) immediately visible rather than buried in a table.
 
 ## Product Leads
 

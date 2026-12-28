@@ -58,14 +58,14 @@ The single INFO item is an expected source-data condition rather than a Phase 6 
 
 Customer-level monetary totals reconcile to delivered revenue:
 
-- RFM total = **$13,221,498.11**
-- Actual delivered total = **$13,221,498.11**
+- RFM total = **R$13,221,498.11**
+- Actual delivered total = **R$13,221,498.11**
 
 ### North Star Metric Integrity
 
 Revenue per active customer is non-NULL:
 
-- **$141.621479**
+- **R$141.621479**
 
 ---
 

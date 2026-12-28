@@ -162,9 +162,9 @@ The complete `TOP 20` result is represented in the screenshot.
 
 ## Volume Leaders and Revenue Leaders Are Not Identical
 
-The highest-volume product is a `furniture_decor` product with **520 units sold** and **$37,104.30** in revenue.
+The highest-volume product is a `furniture_decor` product with **520 units sold** and **R$37,104.30** in revenue.
 
-However, the highest-revenue product is a `health_beauty` product with only **194 units sold** but **$63,560.00** in revenue.
+However, the highest-revenue product is a `health_beauty` product with only **194 units sold** but **R$63,560.00** in revenue.
 
 This demonstrates that **unit volume and revenue performance are distinct dimensions of product success**.
 
@@ -176,8 +176,8 @@ The product with the highest unit volume does not rank first in revenue.
 
 For example:
 
-- Top volume product: **520 units → $37,104.30**
-- Top revenue product: **194 units → $63,560.00**
+- Top volume product: **520 units → R$37,104.30**
+- Top revenue product: **194 units → R$63,560.00**
 
 The difference is consistent with the higher revenue generated per unit by the top-revenue product.
 
@@ -185,7 +185,7 @@ The difference is consistent with the higher revenue generated per unit by the t
 
 ## Some Products Generate High Revenue with Relatively Low Volume
 
-The `computers` product ranked **3rd by revenue** with only **33 units sold**, generating **$45,949.35**.
+The `computers` product ranked **3rd by revenue** with only **33 units sold**, generating **R$45,949.35**.
 
 This is a strong example of a product whose revenue performance is driven by a substantially higher unit price rather than high transaction volume.
 
@@ -239,8 +239,8 @@ A product's strategic importance should therefore be evaluated using **volume, r
 
 The strongest contrast is visible between:
 
-- **Volume leader:** 520 units → $37,104.30 revenue
-- **Revenue leader:** 194 units → $63,560.00 revenue
+- **Volume leader:** 520 units → R$37,104.30 revenue
+- **Revenue leader:** 194 units → R$63,560.00 revenue
 
 This finding is derived directly from the warehouse output.
 

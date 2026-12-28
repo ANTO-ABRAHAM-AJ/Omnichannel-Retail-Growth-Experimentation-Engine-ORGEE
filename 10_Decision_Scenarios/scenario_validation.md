@@ -111,7 +111,7 @@ Difference (≈0.01M) is fully explained by the slider not landing on exactly 0.
 
 ## 8. Known, intentional finding (not a defect)
 
-The Repeat Purchase Improvement lever produces a much smaller revenue effect than the Conversion or AOV levers at the same slider position (e.g. ~73K vs. ~2.5M each at 0.19). This is correctly explained by the real, verified repeat-customer base being small (2,801) relative to the total customer base (93,358) — it is not visible on the main "Scenario Revenue Impact" chart at its $14–20M scale, which is why a dedicated **Retention Revenue Contribution** card was added specifically to make this lever's effect demonstrable on its own.
+The Repeat Purchase Improvement lever produces a much smaller revenue effect than the Conversion or AOV levers at the same slider position (e.g. ~73K vs. ~2.5M each at 0.19). This is correctly explained by the real, verified repeat-customer base being small (2,801) relative to the total customer base (93,358) — it is not visible on the main "Scenario Revenue Impact" chart at its R$14–20M scale, which is why a dedicated **Retention Revenue Contribution** card was added specifically to make this lever's effect demonstrable on its own.
 
 ---
 

@@ -107,13 +107,13 @@ The output includes:
 
 **November 2017**
 
-- Completed revenue: **$987,765.37**
+- Completed revenue: **R$987,765.37**
 
 ### Lowest Completed-Revenue Month
 
 **September 2018**
 
-- Completed revenue: **$0.00**
+- Completed revenue: **R$0.00**
 
 ### Data-Boundary Note
 
@@ -141,7 +141,7 @@ Therefore, this result is treated as a **dataset-boundary artifact**, not a mean
 
 Completed revenue increased substantially from the beginning of the observation period through 2017 and remained at a relatively high level through most of 2018, with month-to-month fluctuations.
 
-The strongest observed completed-revenue month was **November 2017 at $987,765.37**.
+The strongest observed completed-revenue month was **November 2017 at R$987,765.37**.
 
 The month-over-month results also show that revenue did not increase monotonically; several periods experienced meaningful increases or declines relative to the previous month.
 
@@ -175,7 +175,7 @@ Partial boundary periods should be clearly flagged before using monthly trends f
 
 # 9. Signature Observation
 
-> **November 2017 was the strongest complete-revenue month at $987,765.37, while delivered orders contributed 97.28% of gross revenue.**
+> **November 2017 was the strongest complete-revenue month at R$987,765.37, while delivered orders contributed 97.28% of gross revenue.**
 
 This finding is derived from the actual warehouse output.
 

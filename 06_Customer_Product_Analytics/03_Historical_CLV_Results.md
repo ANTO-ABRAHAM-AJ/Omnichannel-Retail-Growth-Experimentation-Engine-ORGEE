@@ -87,11 +87,11 @@ Only delivered orders are included.
 | Metric | Value |
 |---|---:|
 | Total Customers | 93,358 |
-| Total Historical Value | $13,221,498.11 |
-| Average CLV | $141.62 |
-| Median CLV | $89.73 |
-| Minimum CLV | $0.85 |
-| Maximum CLV | $13,440.00 |
+| Total Historical Value | R$13,221,498.11 |
+| Average CLV | R$141.62 |
+| Median CLV | R$89.73 |
+| Minimum CLV | R$0.85 |
+| Maximum CLV | R$13,440.00 |
 
 ### Screenshot
 
@@ -103,7 +103,7 @@ Only delivered orders are included.
 
 ### Observation 1 — Average CLV is materially above median CLV
 
-Average CLV is **$141.62**, while median CLV is **$89.73**.
+Average CLV is **R$141.62**, while median CLV is **R$89.73**.
 
 The mean being substantially higher than the median indicates a **right-skewed customer-value distribution**, where a relatively smaller number of high-value customers pull the average upward.
 
@@ -111,7 +111,7 @@ The mean being substantially higher than the median indicates a **right-skewed c
 
 ### Observation 2 — Customer value has a very wide range
 
-CLV ranges from **$0.85** to **$13,440.00**.
+CLV ranges from **R$0.85** to **R$13,440.00**.
 
 This large range reinforces that customer value is not evenly distributed across the customer base.
 
@@ -125,16 +125,16 @@ Customers are divided into ten CLV deciles using `NTILE(10)`, ordered from highe
 
 | CLV Decile | Customers | Total Value | % of Total Value | Value Range |
 |---:|---:|---:|---:|---:|
-| 1 | 9,336 | $5,434,024.58 | 41.10% | $279.99–$13,440.00 |
-| 2 | 9,336 | $2,052,212.48 | 15.52% | $179.90–$279.99 |
-| 3 | 9,336 | $1,462,923.09 | 11.06% | $139.00–$179.90 |
-| 4 | 9,336 | $1,145,909.82 | 8.67% | $109.90–$139.00 |
-| 5 | 9,336 | $920,254.29 | 6.96% | $89.70–$109.90 |
-| 6 | 9,336 | $730,177.31 | 5.52% | $69.90–$89.70 |
-| 7 | 9,336 | $564,365.95 | 4.27% | $52.98–$69.90 |
-| 8 | 9,336 | $433,902.45 | 3.28% | $39.90–$52.98 |
-| 9 | 9,335 | $303,650.24 | 2.30% | $25.98–$39.90 |
-| 10 | 9,335 | $174,077.90 | 1.32% | $0.85–$25.98 |
+| 1 | 9,336 | R$5,434,024.58 | 41.10% | R$279.99–R$13,440.00 |
+| 2 | 9,336 | R$2,052,212.48 | 15.52% | R$179.90–R$279.99 |
+| 3 | 9,336 | R$1,462,923.09 | 11.06% | R$139.00–R$179.90 |
+| 4 | 9,336 | R$1,145,909.82 | 8.67% | R$109.90–R$139.00 |
+| 5 | 9,336 | R$920,254.29 | 6.96% | R$89.70–R$109.90 |
+| 6 | 9,336 | R$730,177.31 | 5.52% | R$69.90–R$89.70 |
+| 7 | 9,336 | R$564,365.95 | 4.27% | R$52.98–R$69.90 |
+| 8 | 9,336 | R$433,902.45 | 3.28% | R$39.90–R$52.98 |
+| 9 | 9,335 | R$303,650.24 | 2.30% | R$25.98–R$39.90 |
+| 10 | 9,335 | R$174,077.90 | 1.32% | R$0.85–R$25.98 |
 
 ### Screenshot
 
@@ -158,13 +158,13 @@ The concentration is especially notable because the top decile contains only app
 
 | Segment | Customers | Segment Total Value | Avg CLV | Median CLV |
 |---|---:|---:|---:|---:|
-| Champions | 113 | $55,629.97 | $492.30 | $365.70 |
-| Loyal Customers | 2,413 | $658,962.37 | $273.09 | $195.60 |
-| Potential Loyalists | 21,655 | $4,504,888.68 | $207.83 | $135.00 |
-| Needs Attention | 39,337 | $6,821,592.76 | $173.41 | $116.33 |
-| At Risk | 116 | $5,668.40 | $48.87 | $50.09 |
-| Lost Customers | 15,238 | $609,504.14 | $40.00 | $39.90 |
-| New Customers | 14,486 | $569,651.81 | $39.32 | $39.60 |
+| Champions | 113 | R$55,629.97 | R$492.30 | R$365.70 |
+| Loyal Customers | 2,413 | R$658,962.37 | R$273.09 | R$195.60 |
+| Potential Loyalists | 21,655 | R$4,504,888.68 | R$207.83 | R$135.00 |
+| Needs Attention | 39,337 | R$6,821,592.76 | R$173.41 | R$116.33 |
+| At Risk | 116 | R$5,668.40 | R$48.87 | R$50.09 |
+| Lost Customers | 15,238 | R$609,504.14 | R$40.00 | R$39.90 |
+| New Customers | 14,486 | R$569,651.81 | R$39.32 | R$39.60 |
 
 ### Screenshot
 
@@ -176,9 +176,9 @@ The concentration is especially notable because the top decile contains only app
 
 ### Observation 1 — Champions have the highest average CLV
 
-Champions have an average historical CLV of **$492.30**, the highest among all RFM segments.
+Champions have an average historical CLV of **R$492.30**, the highest among all RFM segments.
 
-Their median CLV is **$365.70**.
+Their median CLV is **R$365.70**.
 
 This confirms that the strongest RFM customers also have the highest realized historical customer value.
 
@@ -188,8 +188,8 @@ This confirms that the strongest RFM customers also have the highest realized hi
 
 Loyal Customers have:
 
-- Average CLV: **$273.09**
-- Median CLV: **$195.60**
+- Average CLV: **R$273.09**
+- Median CLV: **R$195.60**
 - Customer count: **2,413**
 
 Their higher CLV is consistent with their stronger repeat-purchase behavior.
@@ -201,9 +201,9 @@ Their higher CLV is consistent with their stronger repeat-purchase behavior.
 Potential Loyalists have:
 
 - **21,655 customers**
-- **$4.50M** total historical value
-- **$207.83** average CLV
-- **$135.00** median CLV
+- **R$4.50M** total historical value
+- **R$207.83** average CLV
+- **R$135.00** median CLV
 
 This makes them important from both a **population-scale** and **customer-value** perspective.
 
@@ -211,7 +211,7 @@ This makes them important from both a **population-scale** and **customer-value*
 
 ### Observation 4 — Needs Attention is the largest value pool
 
-Needs Attention contributes **$6,821,592.76** in total historical value and has an average CLV of **$173.41**.
+Needs Attention contributes **R$6,821,592.76** in total historical value and has an average CLV of **R$173.41**.
 
 Although its average CLV is below Champions and Loyal Customers, its very large customer population makes its total value substantial.
 
@@ -219,7 +219,7 @@ Although its average CLV is below Champions and Loyal Customers, its very large 
 
 ### Observation 5 — Lost and New Customers have the lowest average CLV
 
-Lost Customers have an average CLV of **$40.00**, while New Customers have an average CLV of **$39.32**.
+Lost Customers have an average CLV of **R$40.00**, while New Customers have an average CLV of **R$39.32**.
 
 These values are substantially below the higher-value RFM segments.
 
@@ -233,8 +233,8 @@ The final result calculates the ratio between average historical CLV for Champio
 
 | Metric | Value |
 |---|---:|
-| Champions Avg CLV | $492.300619 |
-| At-Risk Avg CLV | $48.86517 |
+| Champions Avg CLV | R$492.300619 |
+| At-Risk Avg CLV | R$48.86517 |
 | Champions / At-Risk Ratio | **10.07×** |
 
 ### Screenshot
@@ -245,7 +245,7 @@ The final result calculates the ratio between average historical CLV for Champio
 
 ## 12. Signature Finding
 
-> **Champions have 10.07× higher average historical CLV than At-Risk customers ($492.30 vs $48.87).**
+> **Champions have 10.07× higher average historical CLV than At-Risk customers (R$492.30 vs R$48.87).**
 
 This is the strongest direct connection in this analysis between **RFM behavioral quality and realized customer value**.
 
@@ -367,11 +367,11 @@ Those capabilities belong to later ORGEE phases.
 The output confirms:
 
 - **93,358 customers** are included.
-- Total historical value = **$13,221,498.11**.
-- Average CLV = **$141.62**.
-- Median CLV = **$89.73**.
-- Minimum CLV = **$0.85**.
-- Maximum CLV = **$13,440.00**.
+- Total historical value = **R$13,221,498.11**.
+- Average CLV = **R$141.62**.
+- Median CLV = **R$89.73**.
+- Minimum CLV = **R$0.85**.
+- Maximum CLV = **R$13,440.00**.
 - Ten CLV deciles contain approximately equal customer populations.
 - Segment-level CLV results align with the RFM segments established in Scripts 01–02.
 - Champions have substantially higher average CLV than At-Risk customers.

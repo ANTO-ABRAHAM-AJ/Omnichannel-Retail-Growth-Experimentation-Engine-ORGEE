@@ -11,12 +11,12 @@
 
 | KPI | Current Value | Why It Matters |
 |---|---|---|
-| Total Revenue (delivered) | $13.22M | The baseline every other business figure in this project is measured against |
+| Total Revenue (delivered) | R$13.22M | The baseline every other business figure in this project is measured against |
 | Delivered Orders | 96,478 | Volume of completed, fulfilled transactions |
 | Active Customers | 93,358 | Customers with at least one delivered order |
-| Average Order Value (AOV) | $137.04 | Revenue per transaction — a lever tested directly in Phase 10 |
+| Average Order Value (AOV) | R$137.04 | Revenue per transaction — a lever tested directly in Phase 10 |
 | Purchase Conversion Rate | 9.50% in Power BI (9.48% in the Phase 5 session funnel; the small gap comes from the Power BI view's daily product-level grain) | Efficiency of the funnel from visit to purchase — a lever tested directly in Phase 10 |
-| Revenue per Active Customer (North Star) | $141.62 | The single metric this project treats as the clearest proxy for business health |
+| Revenue per Active Customer (North Star) | R$141.62 | The single metric this project treats as the clearest proxy for business health |
 | Repeat Purchase Rate | 3.00% | The clearest, most concentrated retention gap identified in this project |
 | Revenue Concentration (Top 10% of customers) | 41.14% of total revenue | Quantifies how dependent the business currently is on a small customer base |
 | Revenue Concentration (Top 20% of customers) | 56.78% of total revenue | The same dependency risk, viewed at a slightly wider threshold |
@@ -25,10 +25,10 @@
 
 | Segment | Customer Count | Avg Historical CLV | Notes |
 |---|---|---|---|
-| Champions | 113 | $492.30 | Highest individual value — 10.07× an At-Risk customer's average value |
-| Potential Loyalists | 21,655 | $207.83 | The segment combining the most scale with the strongest realistic growth opportunity |
+| Champions | 113 | R$492.30 | Highest individual value — 10.07× an At-Risk customer's average value |
+| Potential Loyalists | 21,655 | R$207.83 | The segment combining the most scale with the strongest realistic growth opportunity |
 | Needs Attention | 39,337 | — | The largest segment by customer count; concentrates the largest share of total historical CLV |
-| At Risk | 116 | $48.87 | The lowest-value segment among those broken out for direct comparison |
+| At Risk | 116 | R$48.87 | The lowest-value segment among those broken out for direct comparison |
 
 ## 4. Why These Specific KPIs, and Not Others
 

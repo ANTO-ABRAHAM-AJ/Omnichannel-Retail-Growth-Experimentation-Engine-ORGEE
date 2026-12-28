@@ -127,11 +127,11 @@ The SQL returns **13 KPI rows**.
 
 | KPI Level | KPI | Actual Value |
 |---|---|---:|
-| L1 - North Star | Revenue per Active Customer | **$141.62** |
-| L2 - Revenue | Total Delivered Revenue | **$13,221,498.11** |
+| L1 - North Star | Revenue per Active Customer | **R$141.62** |
+| L2 - Revenue | Total Delivered Revenue | **R$13,221,498.11** |
 | L3 - Acquisition | Avg New Customers per Month | **4,059** |
 | L3 - Retention | Repeat Purchase Rate % | **3.00%** |
-| L3 - AOV | Average Order Value | **$137.04** |
+| L3 - AOV | Average Order Value | **R$137.04** |
 | L3 - Purchases | Total Delivered Orders | **96,478** |
 | L4 - Conversion | Visit-to-Purchase Conversion Rate % | **9.48%** |
 | L5 - Funnel | Visit | **500,000** |
@@ -151,9 +151,9 @@ The SQL returns **13 KPI rows**.
 
 The top of the tree is:
 
-- Delivered Revenue = **$13,221,498.11**
+- Delivered Revenue = **R$13,221,498.11**
 - Active Customers = **93,358**
-- Revenue per Active Customer = **$141.62**
+- Revenue per Active Customer = **R$141.62**
 
 The North Star therefore reconciles directly to the Phase 6 customer and revenue totals.
 
@@ -194,7 +194,7 @@ shows a customer base dominated by first-time purchasing behavior.
 
 AOV is:
 
-> **$137.04**
+> **R$137.04**
 
 This provides the order-level value component supporting delivered revenue.
 
@@ -232,11 +232,11 @@ The funnel therefore provides the behavioral path behind the conversion KPI.
 
 ## 11. Key Observations
 
-### Observation 1 — The North Star is $141.62
+### Observation 1 — The North Star is R$141.62
 
 The overall ORGEE North Star is:
 
-> **$141.62 delivered revenue per active customer**
+> **R$141.62 delivered revenue per active customer**
 
 This reconciles to the total delivered revenue and active-customer population.
 
@@ -400,10 +400,10 @@ The resulting KPI output now contains an actual value for every conceptual node 
 The key KPI values reconcile with previously validated Phase 4–6 results:
 
 - Active Customers = **93,358**
-- Delivered Revenue = **$13,221,498.11**
-- Revenue per Active Customer = **$141.62**
+- Delivered Revenue = **R$13,221,498.11**
+- Revenue per Active Customer = **R$141.62**
 - Repeat Purchase Rate = **3.00%**
-- Average Order Value = **$137.04**
+- Average Order Value = **R$137.04**
 - Delivered Orders = **96,478**
 - Visit-to-Purchase Conversion = **9.48%**
 - Visit sessions = **500,000**

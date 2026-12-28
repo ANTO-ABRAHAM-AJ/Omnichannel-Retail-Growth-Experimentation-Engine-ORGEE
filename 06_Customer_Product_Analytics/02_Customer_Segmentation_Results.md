@@ -101,13 +101,13 @@ The first result set provides the core Phase 6 segmentation table.
 
 | Segment | Customers | % Customers | Segment Revenue | % Revenue | Avg Customer Value | Avg Order Value | Avg Frequency | Avg Recency Days |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Needs Attention | 39,337 | 42.14% | $6,821,592.76 | 51.59% | $173.41 | $173.31 | 1.00 | 312.6 |
-| Potential Loyalists | 21,655 | 23.20% | $4,504,888.68 | 34.04% | $207.83 | $207.83 | 1.00 | 90.7 |
-| Loyal Customers | 2,413 | 2.58% | $658,962.37 | 4.98% | $273.09 | $133.31 | 2.05 | 223.0 |
-| Lost Customers | 15,238 | 16.32% | $609,504.14 | 4.61% | $40.00 | $40.00 | 1.00 | 395.6 |
-| New Customers | 14,486 | 15.52% | $569,651.81 | 4.31% | $39.32 | $39.32 | 1.00 | 88.8 |
-| Champions | 113 | 0.12% | $55,629.97 | 0.42% | $492.30 | $140.73 | 3.56 | 91.5 |
-| At Risk | 116 | 0.12% | $5,668.40 | 0.04% | $48.87 | $23.83 | 2.10 | 410.0 |
+| Needs Attention | 39,337 | 42.14% | R$6,821,592.76 | 51.59% | R$173.41 | R$173.31 | 1.00 | 312.6 |
+| Potential Loyalists | 21,655 | 23.20% | R$4,504,888.68 | 34.04% | R$207.83 | R$207.83 | 1.00 | 90.7 |
+| Loyal Customers | 2,413 | 2.58% | R$658,962.37 | 4.98% | R$273.09 | R$133.31 | 2.05 | 223.0 |
+| Lost Customers | 15,238 | 16.32% | R$609,504.14 | 4.61% | R$40.00 | R$40.00 | 1.00 | 395.6 |
+| New Customers | 14,486 | 15.52% | R$569,651.81 | 4.31% | R$39.32 | R$39.32 | 1.00 | 88.8 |
+| Champions | 113 | 0.12% | R$55,629.97 | 0.42% | R$492.30 | R$140.73 | 3.56 | 91.5 |
+| At Risk | 116 | 0.12% | R$5,668.40 | 0.04% | R$48.87 | R$23.83 | 2.10 | 410.0 |
 
 **Total customers:** 93,358
 
@@ -133,7 +133,7 @@ Because Needs Attention is the residual segment, it should not automatically be 
 
 Potential Loyalists contain **21,655 customers (23.20%)** and contribute **34.04% of revenue**.
 
-Their average customer value is **$207.83**, while their average recency is only **90.7 days**.
+Their average customer value is **R$207.83**, while their average recency is only **90.7 days**.
 
 This combination indicates a relatively recent and financially meaningful one-order customer population that may be important for future repeat-purchase analysis.
 
@@ -141,13 +141,13 @@ This combination indicates a relatively recent and financially meaningful one-or
 
 ### Observation 3 — Champions have the highest average customer value
 
-Champions have an average customer value of **$492.30**, the highest among all segments.
+Champions have an average customer value of **R$492.30**, the highest among all segments.
 
 They also have:
 
 - Average frequency: **3.56 orders**
 - Average recency: **91.5 days**
-- Average order value: **$140.73**
+- Average order value: **R$140.73**
 
 However, Champions represent only **0.12% of customers** and **0.42% of revenue**.
 
@@ -160,8 +160,8 @@ Therefore, their high individual value does not mean they are the largest revenu
 Loyal Customers have:
 
 - **2.05 average orders**
-- **$273.09 average customer value**
-- **$133.31 average order value**
+- **R$273.09 average customer value**
+- **R$133.31 average order value**
 
 They represent **2.58% of customers** and **4.98% of revenue**.
 
@@ -173,7 +173,7 @@ This segment demonstrates materially stronger repeat-purchase behavior than the 
 
 Lost Customers contain **15,238 customers (16.32%)** but contribute only **4.61% of revenue**.
 
-Their average customer value is **$40.00**, with an average recency of **395.6 days**.
+Their average customer value is **R$40.00**, with an average recency of **395.6 days**.
 
 This indicates a large inactive population with relatively low realized value under the historical observation period.
 

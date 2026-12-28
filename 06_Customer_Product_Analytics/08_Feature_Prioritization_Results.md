@@ -34,7 +34,7 @@ The At-Risk opportunity now applies the **complete RFM segmentation CASE first**
 This preserves the branch precedence used by the core RFM segmentation and reconciles to:
 
 - **116 At-Risk customers**
-- **$5,668.40 historical monetary value**
+- **R$5,668.40 historical monetary value**
 
 ### Revenue concentration alignment
 
@@ -43,7 +43,7 @@ The revenue-concentration opportunity now computes the actual top-10%-by-revenue
 The same population supplies both:
 
 - Reach = **9,357 customers**
-- Revenue-at-stake = **$5,439,904.37**
+- Revenue-at-stake = **R$5,439,904.37**
 
 This avoids using the rounded Phase 4 41.14% share as a hardcoded multiplication of total revenue.
 
@@ -70,10 +70,10 @@ Phase 4 and Phase 5 findings are referenced as evidence where appropriate.
 | Opportunity | Category | Reach | Revenue at Stake | Reach Score | Revenue Score | Priority Score | Rank |
 |---|---|---:|---:|---:|---:|---:|---:|
 | Improve search prominence / discoverability | Funnel / UX | 500,000 | NULL | 5 | 3 | 8 | 1 |
-| Grow revenue concentration risk — top 10% customer dependency | Customer | 9,357 | $5,439,904.37 | 2 | 5 | 7 | 2 |
+| Grow revenue concentration risk — top 10% customer dependency | Customer | 9,357 | R$5,439,904.37 | 2 | 5 | 7 | 2 |
 | Improve Product View to Add to Cart | Funnel / UX | 405,699 | NULL | 4 | 3 | 7 | 2 |
 | Reduce Cart Abandonment (Add to Checkout) | Funnel / UX | 151,078 | NULL | 3 | 3 | 6 | 4 |
-| Retention program for At-Risk high-value customers | Customer | 116 | $5,668.40 | 1 | 4 | 5 | 5 |
+| Retention program for At-Risk high-value customers | Customer | 116 | R$5,668.40 | 1 | 4 | 5 | 5 |
 
 ### Screenshot
 

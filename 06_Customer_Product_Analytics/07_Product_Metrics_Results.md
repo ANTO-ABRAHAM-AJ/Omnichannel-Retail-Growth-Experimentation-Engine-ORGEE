@@ -98,12 +98,12 @@ Selected results include:
 
 | Category | Revenue Rank | Cart Volume Rank | Revenue | Cart Sessions | Rank Gap |
 |---|---:|---:|---:|---:|---:|
-| health_beauty | 1 | 4 | $1,233,131.72 | 13,807 | -3 |
-| watches_gifts | 2 | 9 | $1,167,176.98 | 7,426 | -7 |
-| bed_bath_table | 3 | 1 | $1,023,434.76 | 17,226 | 2 |
-| sports_leisure | 4 | 2 | $954,852.55 | 16,342 | 2 |
-| computers_accessories | 5 | 7 | $888,724.61 | 9,365 | -2 |
-| furniture_decor | 6 | 3 | $711,927.69 | 15,246 | 3 |
+| health_beauty | 1 | 4 | R$1,233,131.72 | 13,807 | -3 |
+| watches_gifts | 2 | 9 | R$1,167,176.98 | 7,426 | -7 |
+| bed_bath_table | 3 | 1 | R$1,023,434.76 | 17,226 | 2 |
+| sports_leisure | 4 | 2 | R$954,852.55 | 16,342 | 2 |
+| computers_accessories | 5 | 7 | R$888,724.61 | 9,365 | -2 |
+| furniture_decor | 6 | 3 | R$711,927.69 | 15,246 | 3 |
 
 ### Screenshot
 

@@ -86,8 +86,8 @@ Therefore these metrics use a clearly disclosed **proxy**:
 
 | Variant | Conversions with Proxy Value | AOV Proxy | Revenue/User Proxy |
 |---|---:|---:|---:|
-| Control | 46 | **$114.72** | **$2.37** |
-| Treatment | 46 | **$266.26** | **$5.60** |
+| Control | 46 | **R$114.72** | **R$2.37** |
+| Treatment | 46 | **R$266.26** | **R$5.60** |
 
 These are **not actual collected revenue figures**.
 

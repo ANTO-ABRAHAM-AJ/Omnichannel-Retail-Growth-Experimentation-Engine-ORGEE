@@ -282,7 +282,7 @@ Therefore, future retention and customer-value analysis should consider customer
 
 The highest completed-revenue month identified in the analysis is:
 
-> **November 2017 — $987,765.37**
+> **November 2017 — R$987,765.37**
 
 The revenue-by-order-status analysis shows:
 

@@ -49,10 +49,10 @@ This directly quantifies the product-page opportunity identified in Phase 5 and 
 **Evidence:**
 
 - Abandoned sessions: **69,342**
-- Average order value proxy: **$137.04**
-- Rough recovery opportunity if all abandoned sessions converted at the proxy AOV: **$9,502,737.59**
+- Average order value proxy: **R$137.04**
+- Rough recovery opportunity if all abandoned sessions converted at the proxy AOV: **R$9,502,737.59**
 
-The $9.50M figure is explicitly a **rough opportunity proxy**, not forecasted incremental revenue.
+The R$9.50M figure is explicitly a **rough opportunity proxy**, not forecasted incremental revenue.
 
 Abandoned carts do not contain recorded order revenue in this dataset, so delivered-order AOV is used only as a stand-in.
 
@@ -67,7 +67,7 @@ Abandoned carts do not contain recorded order revenue in this dataset, so delive
 **Evidence:**
 
 - At-Risk customers: **116**
-- Historical monetary value: **$5,668.40**
+- Historical monetary value: **R$5,668.40**
 
 The segment is based on the same RFM segmentation logic used elsewhere in Phase 6.
 

@@ -27,8 +27,8 @@ The metric calculations are intentionally isolated to avoid population fan-out a
 |---|---:|---:|
 | Purchase Conversion Rate | **2.1592%** | **2.0567%** |
 | Recommendation CTR | **12.1695%** | **12.5473%** |
-| AOV Proxy | **$114.72** | **$266.26** |
-| Revenue/User Proxy | **$2.37** | **$5.60** |
+| AOV Proxy | **R$114.72** | **R$266.26** |
+| Revenue/User Proxy | **R$2.37** | **R$5.60** |
 | Purchase Rate | **0.0216** | **0.0210** |
 
 The primary conversion result is slightly lower for Treatment.

@@ -169,7 +169,7 @@ The analysis calculates:
 
 | Revenue Decile | Customer Count | Decile Revenue | % of Total Revenue | Cumulative % of Revenue |
 |---:|---:|---:|---:|---:|
-| 1 | 9,336 | R$5,434,024.58 | 41.11% | 41.11% |
+| 1 | 9,336 | R$5,434,024.58 | 41.10% | 41.10% |
 | 2 | 9,336 | R$2,052,212.48 | 15.52% | 56.62% |
 | 3 | 9,336 | R$1,462,923.09 | 11.06% | 67.69% |
 | 4 | 9,336 | R$1,145,909.82 | 8.67% | 76.35% |
@@ -188,7 +188,7 @@ This is the complete result set for the revenue-decile analysis.
 
 The revenue distribution is highly concentrated.
 
-The first revenue decile alone contributes approximately **41.11%** of total revenue.
+The first revenue decile alone contributes approximately **41.10%** of total revenue.
 
 The first two deciles together contribute approximately **56.62%** of total revenue.
 
@@ -246,7 +246,7 @@ The revenue decile analysis reinforces the concentration finding.
 
 The first decile contributes approximately:
 
-**41.11%**
+**41.10%**
 
 of total revenue.
 

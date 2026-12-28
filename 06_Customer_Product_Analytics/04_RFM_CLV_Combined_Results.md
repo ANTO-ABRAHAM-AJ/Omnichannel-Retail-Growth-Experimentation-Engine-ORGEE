@@ -107,13 +107,13 @@ Five quintile scores using `NTILE(5)`.
 
 | Segment | Customers | Revenue | % Revenue | Avg CLV | Avg Frequency | Avg Recency Days | Value Rank |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Champions | 113 | $55,629.97 | 0.42% | $492.30 | 3.56 | 91.5 | 1 |
-| Loyal Customers | 2,413 | $658,962.37 | 4.98% | $273.09 | 2.05 | 223.0 | 2 |
-| Potential Loyalists | 21,655 | $4,504,888.66 | 34.04% | $207.83 | 1.00 | 90.7 | 3 |
-| Needs Attention | 39,337 | $6,821,592.76 | 51.59% | $173.41 | 1.00 | 312.6 | 4 |
-| At Risk | 116 | $5,668.40 | 0.04% | $48.87 | 2.10 | 410.0 | 5 |
-| Lost Customers | 15,238 | $609,504.14 | 4.61% | $40.00 | 1.00 | 395.6 | 6 |
-| New Customers | 14,486 | $569,651.81 | 4.31% | $39.32 | 1.00 | 88.8 | 7 |
+| Champions | 113 | R$55,629.97 | 0.42% | R$492.30 | 3.56 | 91.5 | 1 |
+| Loyal Customers | 2,413 | R$658,962.37 | 4.98% | R$273.09 | 2.05 | 223.0 | 2 |
+| Potential Loyalists | 21,655 | R$4,504,888.66 | 34.04% | R$207.83 | 1.00 | 90.7 | 3 |
+| Needs Attention | 39,337 | R$6,821,592.76 | 51.59% | R$173.41 | 1.00 | 312.6 | 4 |
+| At Risk | 116 | R$5,668.40 | 0.04% | R$48.87 | 2.10 | 410.0 | 5 |
+| Lost Customers | 15,238 | R$609,504.14 | 4.61% | R$40.00 | 1.00 | 395.6 | 6 |
+| New Customers | 14,486 | R$569,651.81 | 4.31% | R$39.32 | 1.00 | 88.8 | 7 |
 
 ### Screenshot
 
@@ -129,7 +129,7 @@ Five quintile scores using `NTILE(5)`.
 
 Champions have the highest average historical CLV:
 
-> **$492.30 per customer**
+> **R$492.30 per customer**
 
 They also have the highest average frequency at **3.56 orders** and a relatively recent average recency of **91.5 days**.
 
@@ -141,10 +141,10 @@ This confirms the relationship between strong RFM behavior and realized customer
 
 Loyal Customers have:
 
-- Average CLV: **$273.09**
+- Average CLV: **R$273.09**
 - Average frequency: **2.05 orders**
 - Average recency: **223.0 days**
-- Total historical value: **$658,962.37**
+- Total historical value: **R$658,962.37**
 
 Their repeat-purchase behavior distinguishes them from the much larger one-order populations.
 
@@ -152,7 +152,7 @@ Their repeat-purchase behavior distinguishes them from the much larger one-order
 
 ### Observation 3 — Potential Loyalists combine scale and value
 
-Potential Loyalists rank **third** by average customer value at **$207.83**.
+Potential Loyalists rank **third** by average customer value at **R$207.83**.
 
 More importantly, they contain **21,655 customers** and contribute **34.04% of total revenue**.
 
@@ -166,7 +166,7 @@ This makes them a particularly important population for future repeat-purchase c
 
 Needs Attention contains **39,337 customers**, or roughly 42% of the customer base, and contributes **51.59% of revenue**.
 
-Its average CLV is **$173.41**, while average recency is **312.6 days**.
+Its average CLV is **R$173.41**, while average recency is **312.6 days**.
 
 Because Needs Attention is the residual segment, it should not be treated as a single homogeneous behavioral group without further investigation.
 
@@ -174,9 +174,9 @@ Because Needs Attention is the residual segment, it should not be treated as a s
 
 ### Observation 5 — At Risk is small in both population and historical value
 
-At Risk contains only **116 customers** and contributes **$5,668.40**, or **0.04% of revenue**.
+At Risk contains only **116 customers** and contributes **R$5,668.40**, or **0.04% of revenue**.
 
-Its average CLV is **$48.87** and average recency is **410.0 days**.
+Its average CLV is **R$48.87** and average recency is **410.0 days**.
 
 Therefore, despite the strategic importance of retention as a concept, the actual historical value currently represented by the At Risk segment is very small in this dataset.
 
@@ -184,9 +184,9 @@ Therefore, despite the strategic importance of retention as a concept, the actua
 
 ### Observation 6 — Lost Customers represent a much larger historical-value pool than At Risk
 
-Lost Customers contain **15,238 customers** and contribute **$609,504.14**, or **4.61% of revenue**.
+Lost Customers contain **15,238 customers** and contribute **R$609,504.14**, or **4.61% of revenue**.
 
-Their average CLV is **$40.00**, with average recency of **395.6 days**.
+Their average CLV is **R$40.00**, with average recency of **395.6 days**.
 
 This means the Lost Customer population is substantially larger than the At Risk population and represents a materially larger historical revenue pool.
 
@@ -203,14 +203,14 @@ The second result focuses specifically on:
 
 | Segment | Customers | Revenue at Stake | Avg Recency Days |
 |---|---:|---:|---:|
-| Lost Customers | 15,238 | $609,504.14 | 395.6 |
-| At Risk | 116 | $5,668.40 | 410.0 |
+| Lost Customers | 15,238 | R$609,504.14 | 395.6 |
+| At Risk | 116 | R$5,668.40 | 410.0 |
 
 ### Screenshot
 
 ![Retention Priority View](images/04B_Retention_Priority.png)
 
-**Combined historical value represented:** $615,172.54
+**Combined historical value represented:** R$615,172.54
 
 This view is intended to size the historical-value pool associated with customers classified as At Risk or Lost.
 
@@ -222,13 +222,13 @@ This view is intended to size the historical-value pool associated with customer
 
 The value ranking follows a clear pattern:
 
-1. Champions — **$492.30 avg CLV**
-2. Loyal Customers — **$273.09**
-3. Potential Loyalists — **$207.83**
-4. Needs Attention — **$173.41**
-5. At Risk — **$48.87**
-6. Lost Customers — **$40.00**
-7. New Customers — **$39.32**
+1. Champions — **R$492.30 avg CLV**
+2. Loyal Customers — **R$273.09**
+3. Potential Loyalists — **R$207.83**
+4. Needs Attention — **R$173.41**
+5. At Risk — **R$48.87**
+6. Lost Customers — **R$40.00**
+7. New Customers — **R$39.32**
 
 The strongest RFM segments therefore also show the strongest realized historical customer value.
 
@@ -251,7 +251,7 @@ makes them a particularly important opportunity for converting first-time purcha
 
 ### Finding 3 — Champions are highly valuable individually but tiny in scale
 
-Champions have the highest average CLV at **$492.30**, but only **113 customers** qualify.
+Champions have the highest average CLV at **R$492.30**, but only **113 customers** qualify.
 
 Therefore, protecting Champions is strategically important for customer value, but they are not the largest scalable growth population.
 
@@ -259,9 +259,9 @@ Therefore, protecting Champions is strategically important for customer value, b
 
 ### Finding 4 — Lost Customers represent the larger win-back pool
 
-Lost Customers have **$609,504.14** in historical value at an average CLV of **$40.00**.
+Lost Customers have **R$609,504.14** in historical value at an average CLV of **R$40.00**.
 
-At Risk customers have only **$5,668.40** in historical value.
+At Risk customers have only **R$5,668.40** in historical value.
 
 Thus, in this particular dataset, a broad Lost Customer reactivation opportunity is materially larger by historical value than the narrowly defined At Risk segment.
 
@@ -359,11 +359,11 @@ The retention-priority result isolates the intended At Risk and Lost Customer po
 
 ## 15. Signature Insight
 
-> **Potential Loyalists combine 21,655 customers with 34.04% of total revenue and an average historical CLV of $207.83, making them the strongest scalable customer-growth opportunity identified so far.**
+> **Potential Loyalists combine 21,655 customers with 34.04% of total revenue and an average historical CLV of R$207.83, making them the strongest scalable customer-growth opportunity identified so far.**
 
 At the same time:
 
-> **Lost Customers represent $609,504.14 of historical value, materially larger than the $5,668.40 associated with the At Risk segment.**
+> **Lost Customers represent R$609,504.14 of historical value, materially larger than the R$5,668.40 associated with the At Risk segment.**
 
 ---
 

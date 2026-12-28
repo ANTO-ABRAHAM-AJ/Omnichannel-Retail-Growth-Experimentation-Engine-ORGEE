@@ -205,7 +205,7 @@ Needs Attention is the largest segment:
 
 - **39,337 customers**
 - **42.14% of customers**
-- **$6,821,592.76 historical value**
+- **R$6,821,592.76 historical value**
 - **51.59% of revenue**
 
 Because this is the residual segment, it should not automatically be treated as one homogeneous customer group.
@@ -219,7 +219,7 @@ Potential Loyalists represent:
 - **21,655 customers**
 - **23.20% of customers**
 - **34.04% of revenue**
-- **$207.83 average historical CLV**
+- **R$207.83 average historical CLV**
 - **90.7 average recency days**
 
 This combination of scale, recent activity and realized value makes Potential Loyalists a major scalable customer-growth opportunity.
@@ -235,7 +235,7 @@ Champions represent only:
 
 However, they have the highest average historical customer value:
 
-> **$492.30**
+> **R$492.30**
 
 They also average:
 
@@ -252,7 +252,7 @@ Loyal Customers represent:
 - **2,413 customers**
 - **2.58% of customers**
 - **4.98% of revenue**
-- **$273.09 average CLV**
+- **R$273.09 average CLV**
 - **2.05 average orders**
 
 Their stronger repeat-purchase behavior makes them an important customer-value segment.
@@ -274,11 +274,11 @@ This is a:
 | Metric | Value |
 |---|---:|
 | Customers | 93,358 |
-| Total Historical Value | $13,221,498.11 |
-| Average CLV | $141.62 |
-| Median CLV | $89.73 |
-| Minimum CLV | $0.85 |
-| Maximum CLV | $13,440.00 |
+| Total Historical Value | R$13,221,498.11 |
+| Average CLV | R$141.62 |
+| Median CLV | R$89.73 |
+| Minimum CLV | R$0.85 |
+| Maximum CLV | R$13,440.00 |
 
 The mean is substantially higher than the median, indicating a right-skewed customer-value distribution.
 
@@ -302,8 +302,8 @@ The strongest direct customer-value contrast is:
 
 | Segment | Average Historical CLV |
 |---|---:|
-| Champions | $492.30 |
-| At Risk | $48.87 |
+| Champions | R$492.30 |
+| At Risk | R$48.87 |
 
 ### Signature Customer Insight
 
@@ -321,13 +321,13 @@ Combining RFM with Historical CLV produces a more useful business view than eith
 
 | Segment | Avg CLV |
 |---|---:|
-| Champions | $492.30 |
-| Loyal Customers | $273.09 |
-| Potential Loyalists | $207.83 |
-| Needs Attention | $173.41 |
-| At Risk | $48.87 |
-| Lost Customers | $40.00 |
-| New Customers | $39.32 |
+| Champions | R$492.30 |
+| Loyal Customers | R$273.09 |
+| Potential Loyalists | R$207.83 |
+| Needs Attention | R$173.41 |
+| At Risk | R$48.87 |
+| Lost Customers | R$40.00 |
+| New Customers | R$39.32 |
 
 ### Strategic Customer Motions
 
@@ -357,7 +357,7 @@ Lost Customers + At Risk
 
 Potential Loyalists represent:
 
-> **21,655 customers + 34.04% of revenue + $207.83 average historical CLV**
+> **21,655 customers + 34.04% of revenue + R$207.83 average historical CLV**
 
 This makes them the strongest **scalable customer-growth opportunity** identified in the customer analytics block.
 
@@ -389,13 +389,13 @@ Across the complete observation period:
 
 | Metric | Value |
 |---|---:|
-| Total Delivered Revenue | $13,221,498.11 |
+| Total Delivered Revenue | R$13,221,498.11 |
 | Total Active Customers | 93,358 |
-| Revenue per Active Customer | **$141.62** |
+| Revenue per Active Customer | **R$141.62** |
 
 ### North Star
 
-> **$141.62 delivered revenue per active customer**
+> **R$141.62 delivered revenue per active customer**
 
 The metric provides a customer-value lens that complements:
 
@@ -436,12 +436,12 @@ The North Star is translated into a measurable hierarchy:
 
 | KPI | Value |
 |---|---:|
-| Revenue per Active Customer | **$141.62** |
-| Total Delivered Revenue | **$13,221,498.11** |
+| Revenue per Active Customer | **R$141.62** |
+| Total Delivered Revenue | **R$13,221,498.11** |
 | Total Active Customers | **93,358** |
 | Avg New Customers / Month | **4,059** |
 | Repeat Purchase Rate | **3.00%** |
-| Average Order Value | **$137.04** |
+| Average Order Value | **R$137.04** |
 | Total Delivered Orders | **96,478** |
 | Visit → Purchase Conversion | **9.48%** |
 | Visits | **500,000** |
@@ -515,10 +515,10 @@ Opportunities without defensible quantified revenue-at-stake receive a neutral r
 | Opportunity | Reach | Revenue at Stake | Priority Score | Rank |
 |---|---:|---:|---:|---:|
 | Improve search prominence / discoverability | 500,000 | — | **8** | **1** |
-| Grow revenue concentration risk — top 10% customer dependency | 9,357 | $5,439,904.37 | **7** | **2** |
+| Grow revenue concentration risk — top 10% customer dependency | 9,357 | R$5,439,904.37 | **7** | **2** |
 | Improve Product View to Add to Cart | 405,699 | — | **7** | **2** |
 | Reduce Cart Abandonment (Add to Checkout) | 151,078 | — | **6** | **4** |
-| Retention program for At-Risk high-value customers | 116 | $5,668.40 | **5** | **5** |
+| Retention program for At-Risk high-value customers | 116 | R$5,668.40 | **5** | **5** |
 
 The tie between revenue concentration and Product View → Add to Cart is correctly represented using SQL `RANK()`.
 
@@ -570,7 +570,7 @@ Phase 5 established:
 The top 10% customer population contains:
 
 - **9,357 customers**
-- **$5,439,904.37 historical value**
+- **R$5,439,904.37 historical value**
 
 This is the directly computed value of the specific top-10%-by-revenue population used in the prioritization.
 
@@ -581,7 +581,7 @@ This is the directly computed value of the specific top-10%-by-revenue populatio
 The exact RFM At-Risk segment contains:
 
 - **116 customers**
-- **$5,668.40 historical value**
+- **R$5,668.40 historical value**
 
 The complete RFM segmentation is applied before filtering to the At-Risk segment, preserving the established branch precedence.
 
@@ -613,10 +613,10 @@ The recommendation is to investigate and improve:
 Evidence:
 
 - **69,342 abandoned sessions**
-- **$137.04 AOV proxy**
-- **$9,502,737.59 rough recovery opportunity**
+- **R$137.04 AOV proxy**
+- **R$9,502,737.59 rough recovery opportunity**
 
-The $9.50M figure is explicitly a:
+The R$9.50M figure is explicitly a:
 
 > **rough opportunity proxy**
 
@@ -631,7 +631,7 @@ It assumes every abandoned session converts using the observed AOV proxy and the
 Evidence:
 
 - **116 At-Risk customers**
-- **$5,668.40 historical value**
+- **R$5,668.40 historical value**
 
 The recommendation is to develop a targeted retention/win-back strategy for the exact RFM At-Risk population.
 
@@ -842,11 +842,11 @@ Exactly one RFM row exists per:
 
 RFM monetary total:
 
-> **$13,221,498.11**
+> **R$13,221,498.11**
 
 Actual delivered revenue:
 
-> **$13,221,498.11**
+> **R$13,221,498.11**
 
 The values reconcile exactly.
 
@@ -866,7 +866,7 @@ This prevents event-level duplication from inflating product metrics.
 
 Revenue per Active Customer:
 
-> **$141.621479**
+> **R$141.621479**
 
 The metric is non-NULL and reconciles to the customer and revenue totals.
 
@@ -914,7 +914,7 @@ This makes them the strongest scalable customer-growth population identified in 
 
 ### North Star
 
-> **$141.62 delivered revenue per active customer.**
+> **R$141.62 delivered revenue per active customer.**
 
 ---
 
@@ -960,7 +960,7 @@ Phase 6 produces a customer-value insight and a product-decision insight.
 
 ### Customer Signature Insight
 
-> **Champions have 10.07× higher average historical CLV than At-Risk customers ($492.30 vs $48.87).**
+> **Champions have 10.07× higher average historical CLV than At-Risk customers (R$492.30 vs R$48.87).**
 
 ### Product Signature Insight
 
@@ -1235,7 +1235,7 @@ The phase demonstrates that:
 
 > **Champions have substantially higher individual historical value.**
 
-> **The North Star is $141.62 delivered revenue per active customer.**
+> **The North Star is R$141.62 delivered revenue per active customer.**
 
 > **Product-level analysis identifies concrete high-view/low-cart opportunities.**
 

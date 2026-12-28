@@ -100,29 +100,29 @@ The SQL calculates monthly delivered revenue, active customers, revenue per acti
 
 | Period | Monthly Revenue | Active Customers | Revenue / Active Customer | Change vs Prior Month |
 |---|---:|---:|---:|---:|
-| Sep 2016 | $134.97 | 1 | $134.97 | — |
-| Oct 2016 | $40,325.11 | 262 | $153.91 | +18.94 |
-| Dec 2016 | $10.90 | 1 | $10.90 | -143.01 |
-| Jan 2017 | $111,798.36 | 718 | $155.71 | +144.81 |
-| Feb 2017 | $234,223.40 | 1,630 | $143.70 | -12.01 |
-| Mar 2017 | $359,198.85 | 2,508 | $143.22 | -0.47 |
-| Apr 2017 | $340,669.68 | 2,274 | $149.81 | +6.59 |
-| May 2017 | $489,338.25 | 3,479 | $140.65 | -9.16 |
-| Jun 2017 | $421,923.37 | 3,076 | $137.17 | -3.49 |
-| Jul 2017 | $481,604.52 | 3,802 | $126.67 | -10.49 |
-| Aug 2017 | $554,699.70 | 4,114 | $134.83 | +8.16 |
-| Sep 2017 | $607,399.67 | 4,083 | $148.76 | +13.93 |
-| Oct 2017 | $648,247.65 | 4,417 | $146.76 | -2.00 |
-| Nov 2017 | $987,765.37 | 7,183 | $137.51 | -9.25 |
-| Dec 2017 | $726,033.19 | 5,450 | $133.22 | -4.30 |
-| Jan 2018 | $924,645.09 | 6,974 | $132.58 | -0.63 |
-| Feb 2018 | $826,437.13 | 6,400 | $129.13 | -3.45 |
-| Mar 2018 | $953,356.25 | 6,914 | $137.89 | +8.76 |
-| Apr 2018 | $973,534.09 | 6,744 | $144.36 | +6.47 |
-| May 2018 | $977,544.69 | 6,693 | $146.05 | +1.70 |
-| Jun 2018 | $805,077.68 | 6,061 | $141.24 | -4.81 |
-| Jul 2018 | $867,953.46 | 6,100 | $142.29 | +1.04 |
-| Aug 2018 | $838,576.64 | 6,310 | $132.90 | -9.39 |
+| Sep 2016 | R$134.97 | 1 | R$134.97 | — |
+| Oct 2016 | R$40,325.11 | 262 | R$153.91 | +18.94 |
+| Dec 2016 | R$10.90 | 1 | R$10.90 | -143.01 |
+| Jan 2017 | R$111,798.36 | 718 | R$155.71 | +144.81 |
+| Feb 2017 | R$234,223.40 | 1,630 | R$143.70 | -12.01 |
+| Mar 2017 | R$359,198.85 | 2,508 | R$143.22 | -0.47 |
+| Apr 2017 | R$340,669.68 | 2,274 | R$149.81 | +6.59 |
+| May 2017 | R$489,338.25 | 3,479 | R$140.65 | -9.16 |
+| Jun 2017 | R$421,923.37 | 3,076 | R$137.17 | -3.49 |
+| Jul 2017 | R$481,604.52 | 3,802 | R$126.67 | -10.49 |
+| Aug 2017 | R$554,699.70 | 4,114 | R$134.83 | +8.16 |
+| Sep 2017 | R$607,399.67 | 4,083 | R$148.76 | +13.93 |
+| Oct 2017 | R$648,247.65 | 4,417 | R$146.76 | -2.00 |
+| Nov 2017 | R$987,765.37 | 7,183 | R$137.51 | -9.25 |
+| Dec 2017 | R$726,033.19 | 5,450 | R$133.22 | -4.30 |
+| Jan 2018 | R$924,645.09 | 6,974 | R$132.58 | -0.63 |
+| Feb 2018 | R$826,437.13 | 6,400 | R$129.13 | -3.45 |
+| Mar 2018 | R$953,356.25 | 6,914 | R$137.89 | +8.76 |
+| Apr 2018 | R$973,534.09 | 6,744 | R$144.36 | +6.47 |
+| May 2018 | R$977,544.69 | 6,693 | R$146.05 | +1.70 |
+| Jun 2018 | R$805,077.68 | 6,061 | R$141.24 | -4.81 |
+| Jul 2018 | R$867,953.46 | 6,100 | R$142.29 | +1.04 |
+| Aug 2018 | R$838,576.64 | 6,310 | R$132.90 | -9.39 |
 
 ### Screenshot
 
@@ -138,7 +138,7 @@ The output contains **23 rows**, and all 23 returned rows are visible in the scr
 
 Revenue per active customer varies materially from month to month.
 
-The later 2017–2018 period generally sits around the **$130–$150 per active customer** range, with monthly fluctuations rather than a sustained linear increase.
+The later 2017–2018 period generally sits around the **R$130–R$150 per active customer** range, with monthly fluctuations rather than a sustained linear increase.
 
 ---
 
@@ -148,8 +148,8 @@ September 2016 and December 2016 each contain only **one active customer**.
 
 Consequently:
 
-- September 2016 = **$134.97 per active customer**
-- December 2016 = **$10.90 per active customer**
+- September 2016 = **R$134.97 per active customer**
+- December 2016 = **R$10.90 per active customer**
 
 These very small denominators make the earliest monthly values unstable and unsuitable for strong trend conclusions.
 
@@ -159,9 +159,9 @@ These very small denominators make the earliest monthly values unstable and unsu
 
 November 2017 generated:
 
-> **$987,765.37 delivered revenue**
+> **R$987,765.37 delivered revenue**
 
-However, revenue per active customer was **$137.51**.
+However, revenue per active customer was **R$137.51**.
 
 This demonstrates why total revenue and customer-value efficiency should not be treated as the same metric.
 
@@ -169,7 +169,7 @@ This demonstrates why total revenue and customer-value efficiency should not be 
 
 ### Observation 4 — Highest North Star values occur in several lower-volume months
 
-Among the displayed months, January 2017 reaches **$155.71 per active customer**, while October 2016 reaches **$153.91**.
+Among the displayed months, January 2017 reaches **R$155.71 per active customer**, while October 2016 reaches **R$153.91**.
 
 These values are driven by much smaller active-customer populations than later months, so they should not automatically be interpreted as superior business performance.
 
@@ -181,9 +181,9 @@ These values are driven by much smaller active-customer populations than later m
 
 | Metric | Value |
 |---|---:|
-| Total Delivered Revenue | $13,221,498.11 |
+| Total Delivered Revenue | R$13,221,498.11 |
 | Total Active Customers | 93,358 |
-| Overall Revenue per Active Customer | **$141.62** |
+| Overall Revenue per Active Customer | **R$141.62** |
 
 ### Screenshot
 
@@ -195,7 +195,7 @@ These values are driven by much smaller active-customer populations than later m
 
 Across the complete observation period:
 
-> **$13.22M of delivered revenue was generated across 93,358 active customers, producing $141.62 of delivered revenue per active customer.**
+> **R$13.22M of delivered revenue was generated across 93,358 active customers, producing R$141.62 of delivered revenue per active customer.**
 
 The monthly view shows that the North Star is not simply a function of total revenue.
 
@@ -262,8 +262,8 @@ This script focuses exclusively on defining and measuring the North Star Metric.
 The overall North Star calculation reconciles to the historical customer and revenue totals already established in Phase 6:
 
 - Active customers = **93,358**
-- Delivered revenue = **$13,221,498.11**
-- Revenue per active customer = **$141.62**
+- Delivered revenue = **R$13,221,498.11**
+- Revenue per active customer = **R$141.62**
 
 The monthly result correctly uses distinct `customer_unique_id` as the active-customer denominator.
 
@@ -271,7 +271,7 @@ The monthly result correctly uses distinct `customer_unique_id` as the active-cu
 
 ## 15. Signature Insight
 
-> **The overall ORGEE North Star is $141.62 of delivered revenue per active customer across the observation period, while monthly values generally fluctuate around the $130–$150 range once the dataset reaches meaningful customer volumes.**
+> **The overall ORGEE North Star is R$141.62 of delivered revenue per active customer across the observation period, while monthly values generally fluctuate around the R$130–R$150 range once the dataset reaches meaningful customer volumes.**
 
 ---
 

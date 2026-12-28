@@ -56,7 +56,7 @@ Built using Power BI's native **What-If Parameter** feature (Modeling → New pa
 
 ## 4. Formulas
 
-All scenario measures hold the baseline figures ($13.22M revenue, 93,358 customers, $141.62 revenue/customer, 3.00%/2,801 repeat customers) fixed as verified constants, and calculate each lever's contribution **independently**, then sum them — a standard sensitivity-analysis technique ("what if only this changed, holding everything else constant"), deliberately avoiding a more complex interaction model that the project's locked scope excludes ("no complicated simulation").
+All scenario measures hold the baseline figures (R$13.22M revenue, 93,358 customers, R$141.62 revenue/customer, 3.00%/2,801 repeat customers) fixed as verified constants, and calculate each lever's contribution **independently**, then sum them — a standard sensitivity-analysis technique ("what if only this changed, holding everything else constant"), deliberately avoiding a more complex interaction model that the project's locked scope excludes ("no complicated simulation").
 
 ```
 Scenario Revenue =
@@ -106,7 +106,7 @@ Retention Revenue Contribution = 2,801 × Repeat Purchase Improvement % × AOV
 
 ## 6. Key Findings
 
-- At a representative test point (all three levers ≈19%), Scenario Revenue rose from $13.22M to $18.32M (+$5.10M, +38.6%), with the Conversion and AOV levers each contributing roughly $2.5M and the Retention lever contributing roughly $73K.
+- At a representative test point (all three levers ≈19%), Scenario Revenue rose from R$13.22M to R$18.32M (+R$5.10M, +38.6%), with the Conversion and AOV levers each contributing roughly R$2.5M and the Retention lever contributing roughly R$73K.
 - **The Retention lever's effect is real but proportionally small** — about 35× smaller than either of the other two levers at the same percentage improvement. This is a direct, honest consequence of the real repeat-customer base (2,801) being small relative to the total customer base (93,358), not a flaw in the model. It is the reason a dedicated isolated card was added for that lever specifically.
 - Scenario Revenue per Customer is far more sensitive to Conversion and AOV improvements than to Retention improvements, since Retention adds customers who spend at the same average rate as the existing base, while Conversion and AOV increase value per existing customer directly.
 
