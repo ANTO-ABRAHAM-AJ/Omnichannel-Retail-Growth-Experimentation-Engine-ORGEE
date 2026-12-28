@@ -262,7 +262,7 @@ The A/B statistics were written by hand in T-SQL, including the normal-distribut
 
 **Synthetic (generated in Python):** 500,000 sessions, about 3,000,000 events, 50 campaigns across 5 channels, inventory snapshots, cross-device identity links and one A/B experiment. Every generation rule is documented in [Phase 2](02_Hybrid_Data_Engineering/06_Enterprise_Generation_Rules.md).
 
-**Currency:** Olist values are Brazilian reais. This page and Phase 4 write R$; the dashboards and some phase documents write $ for the same reais amounts.
+**Currency:** Olist values are Brazilian reais, written as R$ in this README and in every phase document.
 
 **Files too large for GitHub,** hosted on Google Drive and fully reproducible from the scripts above:
 [`events.csv`](https://drive.google.com/file/d/11hVTD_9GRkK-DlvMsBFr45i0A-7pvh8I/view?usp=drive_link) (362 MB) ·
