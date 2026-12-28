@@ -113,7 +113,7 @@ Phase 11 goes back to the **real Olist orders** and asks a question every market
 | 20 to 24 | **4.05★** · 12.77% bad reviews | **2.91★** · 43.03% bad reviews |
 | 25 to 29 | **3.88★** · 15.34% bad reviews | **2.43★** · 57.97% bad reviews |
 
-Matched on the **same route and the same exact delivery time**, a broken promise costs **1.25 stars** and adds **36.88 points** of 1 to 2 star reviews, about **2,353 extra bad reviews** in total. Ratings fall off a cliff right at the promised date: 4.04★ on the day, 3.73★ one day late, 2.68★ three days late.
+Matched on the **same route and the same exact delivery time**, a broken promise is rated **1.25 stars** lower and has **36.88 points** more 1 to 2 star reviews, about **2,353 extra bad reviews** in total. Ratings fall off a cliff right at the promised date: 4.04★ on the day, 3.73★ one day late, 2.68★ three days late.
 
 The promises are already generous: **92.01%** of orders arrive early, a median of 12 days before the promised date. Yet **6.66%** still break, and they come in **storms**: the worst 8 of 83 weeks hold **42.4%** of all broken promises but only 15.6% of orders.
 
@@ -162,7 +162,7 @@ The what-if page holds a lesson of its own. Raising conversion and order value b
 | 🔁 | **Rebuild the first month after purchase** | Only 0.48% return in month one. Second-order incentives belong here, not spread over a year | High |
 | 💎 | **Spend retention money by segment** | Champions are worth 10.07× at-risk customers, and the top 10% bring 41.14% of revenue | High |
 | 🚫 | **Don't deploy the current recommendation engine** | It lost offline on real Olist purchases (0.07% vs 1.07%) and in the A/B test (p = 0.81). Treat it as research | High |
-| 📦 | **Protect the delivery promise, and add buffer only in storm weeks** | A broken promise costs 1.25 stars at the same delivery time; a backlog-triggered buffer breaks about 30% fewer promises | High |
+| 📦 | **Protect the delivery promise, and add buffer only in storm weeks** | A broken promise is rated 1.25 stars lower at the same delivery time; a backlog-triggered buffer breaks about 30% fewer promises | High |
 | 📣 | **Test before moving marketing budget** | No channel is meaningfully better, so shifting spend now would be guesswork | Medium |
 
 ---
@@ -218,7 +218,7 @@ flowchart TB
 | [08 Experimentation](08_Experimentation/README.md) | Does it lift conversion in a controlled test? | No: p = 0.8126, do not ship |
 | [09 Power BI platform](09_PowerBI_Executive_Platform/README.md) | Can each team see its numbers in one place? | 5 cross-filtered dashboards |
 | [10 Decision scenarios](10_Decision_Scenarios/README.md) | What happens if management pulls a lever? | Conversion and order value move revenue; small retention gains barely do |
-| [11 Delivery promise analytics](11_Delivery_Promise_Analytics/README.md) | Do customers punish slow delivery or broken promises? | Broken promise costs 1.25★ at the same wait; storm rule breaks ~30% fewer |
+| [11 Delivery promise analytics](11_Delivery_Promise_Analytics/README.md) | Do customers punish slow delivery or broken promises? | Broken promises rated 1.25★ lower at the same wait; storm rule breaks ~30% fewer |
 
 ---
 

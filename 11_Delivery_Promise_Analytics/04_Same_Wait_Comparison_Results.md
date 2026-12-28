@@ -71,7 +71,7 @@ To make the comparison stricter, step 2 matches orders on **both the route** (se
 
 - In **every** delivery-time band, late orders are rated more than a full star lower than on-time orders that waited just as long.
 - Waiting longer does lower ratings a little among on-time orders (4.28★ at 10–14 days to 3.79★ at 30–34 days), but that is small next to the drop from breaking the promise.
-- After matching on route and exact delivery time, a broken promise still costs **1.25 stars** and adds **36.88 points** of bad reviews.
+- After matching on route and exact delivery time, a broken promise is still rated **1.25 stars** lower and has **36.88 points** more bad reviews.
 - Removing the 1,382 timestamp-anomaly orders changes nothing.
 
 ---

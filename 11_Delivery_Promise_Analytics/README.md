@@ -76,7 +76,7 @@ No existing table, view or constraint from Phases 3 to 10 is modified.
 
 ## 6. Recommendation
 
-1. **Treat the promised date as a commitment, not an estimate.** At the same delivery time, keeping the promise is worth about 1.25 stars.
+1. **Treat the promised date as a commitment, not an estimate.** At the same delivery time, kept promises are rated about 1.25 stars higher.
 2. **Add buffer only when the network is under stress.** Use the in-transit backlog as a daily signal; when it is in the top 20% (above about 13.5 days of normal deliveries), extend new promises.
 3. **Prioritize the Northeast routes** (AL 20.81%, MA 17.13%, SE 14.97% late) for carrier capacity in storm periods.
 4. **Measure the sales side before scaling.** Longer promises may lower conversion. Run the storm rule as an A/B test that tracks both conversion and broken promises.
