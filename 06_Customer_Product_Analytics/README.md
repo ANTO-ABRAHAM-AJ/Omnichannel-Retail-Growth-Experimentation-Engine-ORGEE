@@ -1022,60 +1022,31 @@ The complete Phase 6 workflow is:
 Each Phase 6 script has its own results documentation and output evidence.
 
 ```text
-01_RFM_Analysis/
-├── 01_rfm_analysis.sql
+06_Customer_Product_Analytics/
 ├── 01_RFM_Analysis_Results.md
-└── images/
-
-02_Customer_Segmentation/
-├── 02_customer_segmentation.sql
+├── 01_rfm_analysis.sql
 ├── 02_Customer_Segmentation_Results.md
-└── images/
-
-03_Historical_CLV/
-├── 03_historical_clv.sql
+├── 02_customer_segmentation.sql
 ├── 03_Historical_CLV_Results.md
-└── images/
-
-04_RFM_CLV_Combined/
-├── 04_rfm_clv_combined.sql
+├── 03_historical_clv.sql
 ├── 04_RFM_CLV_Combined_Results.md
-└── images/
-
-05_06_North_Star_KPI/
-├── 05_north_star_metric.sql
+├── 04_rfm_clv_combined.sql
 ├── 05_North_Star_Metric_Results.md
-└── images/
-
-06_KPI_Tree/
-├── 06_kpi_tree.sql
+├── 05_north_star_metric.sql
 ├── 06_KPI_Tree_Results.md
-└── images/
-
-07_Product_Metrics/
-├── 07_product_metrics.sql
+├── 06_kpi_tree.sql
 ├── 07_Product_Metrics_Results.md
-└── images/
-
-08_Feature_Prioritization/
-├── 08_feature_prioritization.sql
+├── 07_product_metrics.sql
 ├── 08_Feature_Prioritization_Results.md
-└── images/
-
-09_Product_Recommendations/
-├── 09_product_recommendations.sql
+├── 08_feature_prioritization.sql
 ├── 09_Product_Recommendations_Results.md
-└── images/
-
-10_Business_Impact_Analysis/
-├── 10_business_impact_analysis.sql
+├── 09_product_recommendations.sql
 ├── 10_Business_Impact_Analysis_Results.md
-└── images/
-
-11_Phase6_Validation/
-├── 11_phase6_validation.sql
+├── 10_business_impact_analysis.sql
 ├── 11_Phase6_Validation_Results.md
-└── images/
+├── 11_phase6_validation.sql
+├── README.md
+└── images/   (all output screenshots, shared)
 ```
 
 ---

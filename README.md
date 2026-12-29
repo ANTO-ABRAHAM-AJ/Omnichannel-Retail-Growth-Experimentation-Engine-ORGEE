@@ -158,7 +158,7 @@ The what-if page holds a lesson of its own. Raising conversion and order value b
 
 | | Recommendation | Why | Priority |
 |:-:|---|---|:-:|
-| 🛒 | **Check the product-view-to-cart step first** | It is the largest leak in the simulated funnel (62.76%); confirm it on real traffic before investing | High |
+| 🛒 | **Check the product-view-to-cart step** | It is the largest leak in the simulated funnel (62.76%); confirm it on real traffic before investing | High |
 | 🔁 | **Rebuild the first month after purchase** | Only 0.48% return in month one. Second-order incentives belong here, not spread over a year | High |
 | 💎 | **Spend retention money by segment** | Champions are worth 10.07× at-risk customers, and the top 10% bring 41.14% of revenue | High |
 | 🚫 | **Don't deploy the current recommendation engine** | It lost offline on real Olist purchases (0.07% vs 1.07%) and showed no significant lift in the A/B test (p = 0.81). Treat it as research | High |

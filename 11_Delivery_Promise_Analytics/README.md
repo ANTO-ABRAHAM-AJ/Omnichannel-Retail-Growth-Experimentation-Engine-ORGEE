@@ -15,7 +15,7 @@ Real Olist orders only (Phase 2 processed data and the Phase 3 warehouse). No sy
 
 ORGEE's A/B test (Phase 8) was too small to answer causal questions: about 2,200 users per group could only detect very large effects. Phase 11 answers a causal-style question **without running a test**, by using a natural experiment hidden in 95,824 real orders.
 
-Every order carries a **promised delivery date**. Two customers can wait exactly the same 20 days, but one was promised 25 days and the other 15. If their ratings differ, the difference comes from the **promise**, not the wait.
+Every order carries a **promised delivery date**. Two customers can wait exactly the same 20 days, but one was promised 25 days and the other 15. If their ratings differ, the difference comes from the **promise**, not the wait (observational, so strong evidence rather than proof; see §7).
 
 ---
 
