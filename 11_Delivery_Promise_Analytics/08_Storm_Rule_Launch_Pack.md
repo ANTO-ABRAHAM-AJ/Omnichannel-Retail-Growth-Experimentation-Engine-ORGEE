@@ -22,7 +22,7 @@ Olist already pads its promises (92.01% of orders arrive early), yet **7.61%** o
 
 ## 2. Options
 
-All three were tested on the same **52,462 orders from 2018**, with rules set on 2017 data only (file 07).
+All three were tested on the same **52,462 orders from 2018**, with the backlog thresholds learned on 2017 data only; the chosen setting is one of 12 threshold and extra-day combinations compared on the 2018 orders (file 07).
 
 | Option | What changes | Avg promise | Broken promises |
 |---|---|---:|---:|
