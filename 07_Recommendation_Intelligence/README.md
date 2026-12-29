@@ -4,7 +4,7 @@
 
 **Locked approach:** One content-based recommendation engine, built entirely in T-SQL against the Phase 3 warehouse — no Python, no collaborative filtering, no deep learning (per the locked scope).
 
-**Status:** Complete. 7 scripts, **16 PASS, 2 INFO, 0 FAIL**, one honest (negative) signature insight.
+**Status:** Complete. 7 scripts, **16 PASS, 2 INFO, 0 FAIL**, one evidence-backed negative finding.
 
 ## Structure
 
@@ -42,7 +42,7 @@
 
 5. **Product feature leakage (caught in review)**: `price_norm` (unlike category/weight/volume/photos, which are static catalog attributes) is derived from transactional data and was computed across the entire observation period in Script 02 — meaning the training-only evaluation was unknowingly using future pricing information. Fixed by rebuilding a training-period-only `price_norm` for the evaluation pipeline specifically, replacing every use of `reco.product_features` inside Script 05 (including inside the customer preference profiles themselves, not just the final similarity step).
 
-## The honest signature insight
+## The signature insight (negative)
 
 > **The content-based recommendation engine achieved a 0.07% Hit Rate@5 across 14,490 evaluable customers (using a leakage-safe historical holdout, with a training-period-only product feature set and a baseline evaluated on the identical population), underperforming a naive popularity baseline (1.07%) by roughly 15.3×.** A wider candidate pool was tested and made results worse, indicating that simply increasing candidate coverage was not the solution to the observed performance limitation. The likely explanation: content-based similarity lacks the collaborative signal ("customers who buy X also buy Y") needed to predict genuinely new purchases — a real, structural limitation of the locked one-content-based-engine scope, not a bug.
 
@@ -70,7 +70,7 @@ Run `01` through `07` in strict numeric order — unlike Phases 4-6, this is a g
 
 - 99.53% of profiled customers (94,691 of 95,137) receive Top-5 recommendations.
 - Recommendations are internally coherent (same-category matches, sensible similarity scores).
-- **The engine does not beat a naive popularity baseline at predicting future purchases** — the honest signature insight above.
+- **The engine does not beat a naive popularity baseline at predicting future purchases** — the signature insight above.
 - 14,490 customers were evaluable — a real, usable sample, not a "too little data" result.
 
 **Validation result:** PASS (**16 PASS, 2 INFO, 0 FAIL**).

@@ -1,7 +1,7 @@
 # ORGEE — Phase 8: Experimentation Framework
 
 **Core business question:** Does personalized product recommendation improve purchase conversion compared with a control experience using top-selling products?
-**Status:** Complete. 8 scripts, 12/12 validation checks passing, one honest, statistically-grounded business decision.
+**Status:** Complete. 8 scripts, 12/12 validation checks passing, one statistically grounded business decision.
 
 ## Structure
 
@@ -31,7 +31,7 @@ Before building anything, the actual Python generator source (not just the wareh
 2. **Two consolidation bugs in Script 06**: a first attempt to combine Script 04's four already-correct, isolated metric calculations into fewer combined CTEs introduced (a) a join fan-out that inflated the conversion rate ~4.7x, and (b) a restricted-context denominator that collapsed Revenue-per-User to nearly equal AOV. Fixed by reverting to four properly isolated calculations mirroring Script 04's confirmed-correct structure exactly — a real lesson that "cleaning up" working SQL by merging queries can silently break it.
 3. **Methodological correction in Script 03 (caught in review)**: the original script ran the chi-square test on the ELIGIBLE population (2,223/2,188) and labeled that "SRM". That's not the canonical definition — SRM specifically tests whether the RANDOMIZATION/ASSIGNMENT mechanism itself matched the planned ratio, which can only be answered on the ASSIGNED population (49,720/49,721). Fixed: the primary SRM gate now runs on the assigned population (chi-square ≈0.00001, trivially clean, confirming the deterministic split), with the original eligible-population comparison kept as a separate, explicitly-labeled INFORMATIONAL "exposure balance" diagnostic rather than conflated with SRM.
 
-## The honest signature insight
+## The signature insight
 
 > **Personalized recommendations changed Purchase Conversion Rate by -0.10 percentage points (-4.75% relative lift), with a 95% confidence interval of [-0.95pp, +0.75pp], leading to a DO NOT SHIP decision.**
 
