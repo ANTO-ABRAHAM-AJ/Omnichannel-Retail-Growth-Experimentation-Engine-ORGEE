@@ -265,8 +265,8 @@ The A/B statistics were written by hand in T-SQL, including the normal-distribut
 **Currency:** Olist values are Brazilian reais, written as R$ in this README and in every phase document.
 
 **Files too large for GitHub,** hosted on Google Drive and fully reproducible from the scripts above:
-[`events.csv`](https://drive.google.com/file/d/11hVTD_9GRkK-DlvMsBFr45i0A-7pvh8I/view?usp=drive_link) (362 MB) ·
-[`campaign_exposures.csv`](https://drive.google.com/file/d/1BkWYIp0p2nzSJ43dNpke1v3w3qTXUdUv/view?usp=drive_link) (108 MB) ·
+[`events.csv`](https://drive.google.com/file/d/1BkWYIp0p2nzSJ43dNpke1v3w3qTXUdUv/view?usp=drive_link) (362 MB) ·
+[`campaign_exposures.csv`](https://drive.google.com/file/d/11hVTD_9GRkK-DlvMsBFr45i0A-7pvh8I/view?usp=drive_link) (108 MB) ·
 [`inventory_observations.csv`](https://drive.google.com/file/d/1HtT-xueyAtUMmAS3pPgEw_R8w4EPv4yr/view?usp=drive_link) (89 MB) ·
 [`olist_geolocation_dataset.csv`](https://drive.google.com/file/d/1tj4grRnNVFQX57K0eE_0NWPXS2ml_zqD/view?usp=drive_link) (58 MB, raw) ·
 [`sessions.csv`](https://drive.google.com/file/d/1jDxmWkbzxn0y6FPJURXuVxLQpzm5D3wh/view?usp=drive_link) (52 MB)
