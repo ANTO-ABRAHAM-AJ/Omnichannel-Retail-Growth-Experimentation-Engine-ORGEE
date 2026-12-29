@@ -61,7 +61,7 @@ What makes it different is the honesty: **three of the five growth ideas did not
 | 01 | A personalized recommendation engine beats recommending best-sellers | Offline Hit Rate@5 on real Olist purchases was **0.07%** against **1.07%** for a simple popularity list, about 15× worse | [Phase 7](07_Recommendation_Intelligence/README.md) |
 | 02 | Personalization lifts purchase conversion | Treatment **2.06%** vs control **2.16%**, p = 0.8126. Formal decision: **do not ship** | [Phase 8](08_Experimentation/README.md) |
 | 03 | Some marketing channels clearly outperform others | All 5 channels convert at **0.78% to 0.83%**, within 0.05 points of each other, which is normal random variation | [Phase 4](04_Advanced_SQL_Analytics/09_Marketing_Performance_Results.md) |
-| 04 | A small group of customers drives most of the value | The top 10% bring **41.14%** of revenue. Champions are worth **10.07×** an at-risk customer | [Phase 6](06_Customer_Product_Analytics/README.md) |
+| 04 | A small group of customers drives an outsized share of the value | The top 10% bring **41.14%** of revenue. Champions are worth **10.07×** an at-risk customer | [Phase 6](06_Customer_Product_Analytics/README.md) |
 | 05 | Retention is the business's weakest link | Only **3.00%** of customers ever place a second order, and **0.48%** come back in month one | [Phase 5](05_Customer_Journey_Analytics/README.md) |
 
 ---
@@ -117,7 +117,7 @@ Matched on the **same route and the same exact delivery time**, a broken promise
 
 The promises are already generous: **92.01%** of orders arrive early, a median of 12 days before the promised date. Yet **6.66%** still break, and they come in **storms**: the worst 8 of 83 weeks hold **42.4%** of all broken promises but only 15.6% of orders.
 
-**A warning sign is visible on the day of purchase.** When the number of parcels already in transit is high, new orders break their promise about 3 times as often (12.92% vs 4.10%). A **storm rule** that adds 10 days to the promise only on those days was set on 2017 data and tested on 52,462 orders from 2018:
+**A warning sign is visible on the day of purchase.** When the number of parcels already in transit is high, new orders break their promise about 3 times as often (12.92% vs 4.10%). A **storm rule** that adds 10 days to the promise only on those days used thresholds learned on 2017 orders; the setting was chosen from 12 compared on 52,462 orders from 2018:
 
 | Policy (2018 test orders) | Average promise | Promises broken |
 |---|:-:|:-:|
@@ -161,7 +161,7 @@ The what-if page holds a lesson of its own. Raising conversion and order value b
 | 🛒 | **Check the product-view-to-cart step first** | It is the largest leak in the simulated funnel (62.76%); confirm it on real traffic before investing | High |
 | 🔁 | **Rebuild the first month after purchase** | Only 0.48% return in month one. Second-order incentives belong here, not spread over a year | High |
 | 💎 | **Spend retention money by segment** | Champions are worth 10.07× at-risk customers, and the top 10% bring 41.14% of revenue | High |
-| 🚫 | **Don't deploy the current recommendation engine** | It lost offline on real Olist purchases (0.07% vs 1.07%) and in the A/B test (p = 0.81). Treat it as research | High |
+| 🚫 | **Don't deploy the current recommendation engine** | It lost offline on real Olist purchases (0.07% vs 1.07%) and showed no significant lift in the A/B test (p = 0.81). Treat it as research | High |
 | 📦 | **Protect the delivery promise, and add buffer only in storm weeks** | A broken promise is rated 1.25 stars lower at the same delivery time; a backlog-triggered buffer breaks about 30% fewer promises | High |
 | 📣 | **Test before moving marketing budget** | No channel is meaningfully better, so shifting spend now would be guesswork | Medium |
 

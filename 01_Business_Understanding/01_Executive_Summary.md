@@ -2,7 +2,7 @@
 ## 01. Executive Summary
 
 **Project:** ORGEE — Omnichannel Retail & Growth Experimentation Engine
-**Project 2** of a two-project portfolio (Project 1: Risk Intelligence & Fraud Analytics — a separate project, focused on fraud detection rather than growth analytics).
+**Project 2** of a three-project portfolio (Project 1: EFPIP, FinTech fraud analytics; Project 3: PULSE, marketplace optimization).
 **Theme:** Customer Growth • Product Analytics • Experimentation • Executive Decision Support
 
 ---
